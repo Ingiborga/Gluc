@@ -76,344 +76,7 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e9d47b17-46be-4444-bfa9-1735b34eb0d8" name="Changes" comment="root sendData work now">
-      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/GlucServer/.idea/GlucServer.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/test/ble/GlucoseAlarmReceiver.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/test/ble/GlucoseSimulator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/LICENSE" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/NOTICE" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/README" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/bin/gradle" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/bin/gradle.bat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/checksums/checksums.lock" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/checksums/md5-checksums.bin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/checksums/sha1-checksums.bin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidPluginAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxActivityLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxComposeLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxComposeUiLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxComposeUiTestLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxComposeUiToolingLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxCoreLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxEspressoLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxLifecycleLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxLifecycleRuntimeLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibs$BundleAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibs$ConstraintLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibs$KotlinPluginAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibs$PluginAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibs$VersionAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibs.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidPluginAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxActivityLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxComposeLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxComposeUiLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxComposeUiTestLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxComposeUiToolingLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxCoreLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxEspressoLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxLifecycleLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxLifecycleRuntimeLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$BundleAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$ConstraintLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$KotlinPluginAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$PluginAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$VersionAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/sources/org/gradle/accessors/dm/LibrariesForLibs.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/9c1209699ede4102ccdf740e44261500faa674df/sources/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/dependencies-accessors.lock" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidPluginAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxActivityLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxComposeLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxComposeUiLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxComposeUiTestLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxComposeUiToolingLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxCoreLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxEspressoLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxLifecycleLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibs$AndroidxLifecycleRuntimeLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibs$BundleAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibs$ConstraintLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibs$KotlinPluginAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibs$PluginAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibs$VersionAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibs.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidPluginAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxActivityLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxComposeLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxComposeUiLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxComposeUiTestLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxComposeUiToolingLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxCoreLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxEspressoLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxLifecycleLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$AndroidxLifecycleRuntimeLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$BundleAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$ConstraintLibraryAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$KotlinPluginAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$PluginAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock$VersionAccessors.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/classes/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/sources/org/gradle/accessors/dm/LibrariesForLibs.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/e50aceb1eb87354aae8f37b6f24e7dcf2462d3f5/sources/org/gradle/accessors/dm/LibrariesForLibsInPluginsBlock.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/executionHistory.bin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/dependencies-accessors/gc.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/executionHistory/executionHistory.bin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/executionHistory/executionHistory.lock" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/fileChanges/last-build.bin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/fileHashes/fileHashes.bin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/fileHashes/fileHashes.lock" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/fileHashes/resourceHashesCache.bin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/gc.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/init.d/readme.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/HikariCP-4.0.3.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/agents/gradle-instrumentation-agent-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/annotations-24.0.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/ant-1.10.13.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/ant-antlr-1.10.12.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/ant-junit-1.10.12.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/ant-launcher-1.10.13.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/antlr4-runtime-4.7.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/asm-9.4.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/asm-commons-9.4.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/asm-tree-9.4.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/commons-compress-1.21.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/commons-io-2.11.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/commons-lang-2.6.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/failureaccess-1.0.1.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/fastutil-8.5.2-min.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/file-events-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/file-events-linux-aarch64-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/file-events-linux-amd64-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/file-events-osx-aarch64-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/file-events-osx-amd64-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/file-events-windows-amd64-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/file-events-windows-amd64-min-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/file-events-windows-i386-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/file-events-windows-i386-min-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-api-metadata-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-base-annotations-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-base-services-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-base-services-groovy-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-bootstrap-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-build-cache-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-build-cache-base-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-build-cache-packaging-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-build-events-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-build-operations-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-build-option-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-cli-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-core-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-core-api-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-enterprise-logging-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-enterprise-operations-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-enterprise-workers-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-execution-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-file-collections-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-file-temp-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-file-watching-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-files-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-functional-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-hashing-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-installation-beacon-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-internal-instrumentation-api-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-jvm-services-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-kotlin-dsl-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-kotlin-dsl-tooling-models-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-launcher-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-logging-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-logging-api-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-messaging-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-model-core-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-model-groovy-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-native-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-normalization-java-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-persistent-cache-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-problems-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-process-services-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-resources-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-runtime-api-info-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-snapshots-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-tooling-api-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-worker-processes-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-worker-services-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gradle-wrapper-shared-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/groovy-3.0.17.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/groovy-ant-3.0.17.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/groovy-astbuilder-3.0.17.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/groovy-console-3.0.17.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/groovy-datetime-3.0.17.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/groovy-dateutil-3.0.17.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/groovy-docgenerator-3.0.17.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/groovy-groovydoc-3.0.17.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/groovy-json-3.0.17.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/groovy-nio-3.0.17.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/groovy-sql-3.0.17.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/groovy-swing-3.0.17.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/groovy-templates-3.0.17.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/groovy-test-3.0.17.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/groovy-xml-3.0.17.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/gson-2.8.9.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/guava-31.1-jre.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/h2-2.1.214.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/hamcrest-core-1.3.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/jansi-1.18.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/javaparser-core-3.17.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/javax.inject-1.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/jcl-over-slf4j-1.7.30.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/jna-5.10.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/jsr305-3.0.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/jul-to-slf4j-1.7.30.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/junit-4.13.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/kotlin-assignment-compiler-plugin-embeddable-1.8.20.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/kotlin-compiler-embeddable-1.8.20.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/kotlin-daemon-embeddable-1.8.20.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/kotlin-reflect-1.8.20.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/kotlin-sam-with-receiver-compiler-plugin-1.8.20.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/kotlin-script-runtime-1.8.20.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/kotlin-scripting-common-1.8.20.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/kotlin-scripting-compiler-embeddable-1.8.20.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/kotlin-scripting-compiler-impl-embeddable-1.8.20.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/kotlin-scripting-jvm-1.8.20.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/kotlin-scripting-jvm-host-1.8.20.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/kotlin-stdlib-1.8.20.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/kotlin-stdlib-common-1.8.20.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/kotlin-stdlib-jdk7-1.8.20.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/kotlin-stdlib-jdk8-1.8.20.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/kotlinx-metadata-jvm-0.5.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/kryo-2.24.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/log4j-over-slf4j-1.7.30.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/minlog-1.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/native-platform-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/native-platform-freebsd-amd64-libcpp-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/native-platform-linux-aarch64-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/native-platform-linux-aarch64-ncurses5-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/native-platform-linux-aarch64-ncurses6-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/native-platform-linux-amd64-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/native-platform-linux-amd64-ncurses5-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/native-platform-linux-amd64-ncurses6-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/native-platform-osx-aarch64-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/native-platform-osx-amd64-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/native-platform-windows-amd64-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/native-platform-windows-amd64-min-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/native-platform-windows-i386-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/native-platform-windows-i386-min-0.22-milestone-24.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/objenesis-2.6.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/aws-java-sdk-core-1.12.365.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/aws-java-sdk-kms-1.12.365.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/aws-java-sdk-s3-1.12.365.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/aws-java-sdk-sts-1.12.365.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/bcpg-jdk15on-1.68.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/bcpkix-jdk15on-1.68.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/bcprov-jdk15on-1.68.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/bsh-2.0b6.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/capsule-0.6.3.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/commons-codec-1.15.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/dd-plist-1.21.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/google-api-client-1.34.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/google-api-services-storage-v1-rev20220705-1.32.1.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/google-http-client-1.42.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/google-http-client-apache-v2-1.42.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/google-http-client-gson-1.42.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/google-oauth-client-1.34.1.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-antlr-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-build-cache-http-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-build-init-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-build-profile-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-code-quality-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-composite-builds-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-configuration-cache-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-dependency-management-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-diagnostics-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-ear-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-enterprise-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-ide-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-ide-native-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-ivy-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-jacoco-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-java-compiler-plugin-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-kotlin-dsl-provider-plugins-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-kotlin-dsl-tooling-builders-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-language-groovy-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-language-java-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-language-jvm-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-language-native-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-maven-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-platform-base-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-platform-jvm-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-platform-native-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-plugin-development-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-plugin-use-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-plugins-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-publish-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-reporting-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-resources-gcs-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-resources-http-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-resources-s3-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-resources-sftp-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-scala-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-security-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-signing-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-test-kit-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-testing-base-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-testing-junit-platform-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-testing-jvm-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-testing-jvm-infrastructure-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-testing-native-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-tooling-api-builders-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-tooling-native-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-version-control-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-workers-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/gradle-wrapper-8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/grpc-context-1.27.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/httpclient-4.5.13.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/httpcore-4.4.14.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/ion-java-1.0.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/ivy-2.3.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/jackson-annotations-2.14.1.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/jackson-core-2.14.1.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/jackson-databind-2.14.1.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/jakarta.activation-2.0.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/jakarta.xml.bind-api-3.0.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/jatl-0.2.3.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/jaxb-core-3.0.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/jaxb-impl-3.0.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/jcifs-1.3.17.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/jcommander-1.78.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/jmespath-java-1.12.365.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/joda-time-2.10.4.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/jsch-0.1.55.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/jsoup-1.15.3.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/junit-platform-commons-1.8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/junit-platform-engine-1.8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/junit-platform-launcher-1.8.2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/jzlib-1.1.3.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/maven-builder-support-3.6.3.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/maven-model-3.6.3.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/maven-repository-metadata-3.6.3.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/maven-settings-3.6.3.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/maven-settings-builder-3.6.3.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/opencensus-api-0.31.1.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/opencensus-contrib-http-util-0.31.1.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/opentest4j-1.2.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/org.eclipse.jgit-5.7.0.202003110725-r.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/plexus-cipher-1.7.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/plexus-interpolation-1.26.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/plexus-sec-dispatcher-1.4.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/plexus-utils-3.3.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/snakeyaml-2.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/plugins/testng-6.3.1.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/qdox-1.12.1.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/slf4j-api-1.7.30.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/tomlj-1.0.0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/trove4j-1.0.20200330.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.2/lib/xml-apis-1.4.01.jar" beforeDir="false" />
+    <list default="true" id="e9d47b17-46be-4444-bfa9-1735b34eb0d8" name="Changes" comment="removed mg\dl">
       <change beforePath="$PROJECT_DIR$/.gradle/8.9/checksums/checksums.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/checksums/checksums.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.9/checksums/md5-checksums.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/checksums/md5-checksums.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.9/checksums/sha1-checksums.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/checksums/sha1-checksums.bin" afterDir="false" />
@@ -423,72 +86,240 @@
       <change beforePath="$PROJECT_DIR$/.gradle/8.9/fileHashes/fileHashes.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/fileHashes/fileHashes.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.9/fileHashes/resourceHashesCache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/fileHashes/resourceHashesCache.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/outputFiles.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/outputFiles.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/file-system.probe" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/file-system.probe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/deploymentTargetSelector.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/deploymentTargetSelector.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__androidx_activity_activity_1_10_1_aar.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__androidx_activity_activity_ktx_1_10_1_aar.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__androidx_annotation_annotation_experimental_1_4_1_aar.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__androidx_annotation_annotation_jvm_1_9_1.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__androidx_collection_collection_jvm_1_4_2.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__androidx_collection_collection_ktx_1_4_2.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__androidx_core_core_1_16_0_aar.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__androidx_core_core_ktx_1_16_0_aar.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__androidx_core_core_viewtree_1_0_0_aar.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__com_github_AppDevNext_AndroidChart_3_1_0_27_aar.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__org_jetbrains_annotations_23_0_0.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__org_jetbrains_kotlin_kotlin_stdlib_2_1_20.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__org_jetbrains_kotlinx_kotlinx_coroutines_android_1_7_3.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__org_jetbrains_kotlinx_kotlinx_coroutines_core_jvm_1_7_3.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules/app/Gluc.app.iml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GlucServer/DB/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/GlucServer/DB/models.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GlucServer/api/auth.py" beforeDir="false" afterPath="$PROJECT_DIR$/GlucServer/api/auth.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GlucServer/api/dependencies.py" beforeDir="false" afterPath="$PROJECT_DIR$/GlucServer/api/dependencies.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GlucServer/api/glucose.py" beforeDir="false" afterPath="$PROJECT_DIR$/GlucServer/api/glucose.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GlucServer/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/GlucServer/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GlucServer/security/hashing.py" beforeDir="false" afterPath="$PROJECT_DIR$/GlucServer/security/hashing.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/apk/accuchek_smartguide/debug/app-accuchek_smartguide-debug.apk" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/apk/accuchek_smartguide/debug/app-accuchek_smartguide-debug.apk" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/R.jar" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/R.jar" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_0/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_0/graph.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_1/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_1/graph.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_2/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_2/graph.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_3/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_3/graph.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_4/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_4/graph.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_5/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_5/graph.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/0/classes.dex" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/0/classes.dex" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/10/classes.dex" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/10/classes.dex" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/11/classes.dex" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/11/classes.dex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/11/classes.dex" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/15/classes.dex" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/15/classes.dex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/5/classes.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/dex_archive_input_jar_hashes/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/dex_archive_input_jar_hashes/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/compile-file-map.properties" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/compile-file-map.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-af/values-af.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-am/values-am.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ar/values-ar.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-as/values-as.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-az/values-az.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-b+es+419/values-b+es+419.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-b+sr+Latn/values-b+sr+Latn.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-be/values-be.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-bg/values-bg.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-bn/values-bn.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-bs/values-bs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ca/values-ca.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-cs/values-cs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-da/values-da.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-de/values-de.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-el/values-el.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-en-rAU/values-en-rAU.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-en-rCA/values-en-rCA.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-en-rGB/values-en-rGB.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-en-rIN/values-en-rIN.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-en-rXC/values-en-rXC.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-es-rUS/values-es-rUS.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-es/values-es.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-et/values-et.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-eu/values-eu.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-fa/values-fa.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-fi/values-fi.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-fr-rCA/values-fr-rCA.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-fr/values-fr.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-gl/values-gl.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-gu/values-gu.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-h320dp-port-v13/values-h320dp-port-v13.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-h360dp-land-v13/values-h360dp-land-v13.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-h480dp-land-v13/values-h480dp-land-v13.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-h550dp-port-v13/values-h550dp-port-v13.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-h720dp-v13/values-h720dp-v13.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-hdpi-v4/values-hdpi-v4.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-hi/values-hi.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-hr/values-hr.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-hu/values-hu.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-hy/values-hy.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-in/values-in.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-is/values-is.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-it/values-it.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-iw/values-iw.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ja/values-ja.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ka/values-ka.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-kk/values-kk.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-km/values-km.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-kn/values-kn.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ko/values-ko.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ky/values-ky.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-land/values-land.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-large-v4/values-large-v4.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ldltr-v21/values-ldltr-v21.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ldrtl-v17/values-ldrtl-v17.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-lo/values-lo.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-lt/values-lt.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-lv/values-lv.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-mk/values-mk.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ml/values-ml.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-mn/values-mn.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-mr/values-mr.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ms/values-ms.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-my/values-my.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-nb/values-nb.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ne/values-ne.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-night-v8/values-night-v8.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-nl/values-nl.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-or/values-or.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-pa/values-pa.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-pl/values-pl.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-port/values-port.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-pt-rBR/values-pt-rBR.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-pt-rPT/values-pt-rPT.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-pt/values-pt.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ro/values-ro.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ru/values-ru.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-si/values-si.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-sk/values-sk.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-sl/values-sl.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-small-v4/values-small-v4.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-sq/values-sq.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-sr/values-sr.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-sv/values-sv.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-sw/values-sw.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-sw600dp-v13/values-sw600dp-v13.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ta/values-ta.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-te/values-te.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-th/values-th.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-tl/values-tl.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-tr/values-tr.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-uk/values-uk.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ur/values-ur.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-uz/values-uz.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v16/values-v16.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v17/values-v17.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v18/values-v18.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v21/values-v21.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v22/values-v22.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v23/values-v23.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v24/values-v24.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v25/values-v25.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v26/values-v26.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v28/values-v28.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v31/values-v31.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v34/values-v34.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-vi/values-vi.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-w320dp-land-v13/values-w320dp-land-v13.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-w360dp-port-v13/values-w360dp-port-v13.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-w400dp-port-v13/values-w400dp-port-v13.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-w600dp-land-v13/values-w600dp-land-v13.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-watch-v20/values-watch-v20.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-watch-v21/values-watch-v21.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-xlarge-v4/values-xlarge-v4.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-zh-rCN/values-zh-rCN.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-zh-rHK/values-zh-rHK.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-zh-rTW/values-zh-rTW.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-zu/values-zu.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values/values.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/packageAccuchek_smartguideDebugResources/compile-file-map.properties" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/packageAccuchek_smartguideDebugResources/compile-file-map.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/packageAccuchek_smartguideDebugResources/merged.dir/values/values.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/packageAccuchek_smartguideDebug/tmp/accuchek_smartguideDebug/dex-renamer-state.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/incremental/packageAccuchek_smartguideDebug/tmp/accuchek_smartguideDebug/dex-renamer-state.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/packageAccuchek_smartguideDebug/tmp/accuchek_smartguideDebug/zip-cache/androidResources" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/incremental/packageAccuchek_smartguideDebug/tmp/accuchek_smartguideDebug/zip-cache/androidResources" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/AuthActivity$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/AuthActivity$1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/AuthActivity$2.class" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/AuthActivity$2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/AuthActivity.class" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/AuthActivity.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/MainActivity$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/MainActivity$1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/MainActivity.class" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/MainActivity.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/db/DbTools.class" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/db/DbTools.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/AuthActivity$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/AuthActivity$2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/AuthActivity.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/GraphActivity.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/MainActivity$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/MainActivity.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/ProfileActivity.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/BleDataCallback.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/BleFactory.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/BleManager$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/BleManager$BleManagerListener.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/BleManager.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/BluetoothScanner$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/BluetoothScanner$ScanCallbackListener.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/BluetoothScanner.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/GlucoseMonitorService$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/GlucoseMonitorService$2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/GlucoseMonitorService$3.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/GlucoseMonitorService$4.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/GlucoseMonitorService$5.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/GlucoseMonitorService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/mock/BleMockImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/broadcast/BroadcastReceiver.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/broadcast/BroadcastService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/db/DBHelper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/db/DbTools.class" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/linked_resources_binary_format/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/linked-resources-binary-format-accuchek_smartguideDebug.ap_" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/linked_resources_binary_format/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/linked-resources-binary-format-accuchek_smartguideDebug.ap_" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/local_only_symbol_list/accuchek_smartguideDebug/parseAccuchek_smartguideDebugLocalResources/R-def.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/local_only_symbol_list/accuchek_smartguideDebug/parseAccuchek_smartguideDebugLocalResources/R-def.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/manifest_merge_blame_file/accuchek_smartguideDebug/processAccuchek_smartguideDebugMainManifest/manifest-merger-blame-accuchek_smartguide-debug-report.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/manifest_merge_blame_file/accuchek_smartguideDebug/processAccuchek_smartguideDebugMainManifest/manifest-merger-blame-accuchek_smartguide-debug-report.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/merged_manifest/accuchek_smartguideDebug/processAccuchek_smartguideDebugMainManifest/AndroidManifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/merged_manifest/accuchek_smartguideDebug/processAccuchek_smartguideDebugMainManifest/AndroidManifest.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/merged_manifests/accuchek_smartguideDebug/processAccuchek_smartguideDebugManifest/AndroidManifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/merged_manifests/accuchek_smartguideDebug/processAccuchek_smartguideDebugManifest/AndroidManifest.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/merged_res/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/layout_activity_main.xml.flat" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/merged_res/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/layout_activity_main.xml.flat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/merged_res_blame_folder/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/out/single/mergeAccuchek_smartguideDebugResources.json" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/merged_res_blame_folder/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/out/single/mergeAccuchek_smartguideDebugResources.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/packaged_manifests/accuchek_smartguideDebug/processAccuchek_smartguideDebugManifestForPackage/AndroidManifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/packaged_manifests/accuchek_smartguideDebug/processAccuchek_smartguideDebugManifestForPackage/AndroidManifest.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/AuthActivity$1.dex" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/AuthActivity$1.dex" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/AuthActivity$2.dex" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/AuthActivity$2.dex" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/AuthActivity.dex" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/AuthActivity.dex" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/MainActivity$1.dex" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/MainActivity$1.dex" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/MainActivity.dex" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/MainActivity.dex" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/db/DbTools.dex" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/db/DbTools.dex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/packaged_res/accuchek_smartguideDebug/packageAccuchek_smartguideDebugResources/layout/activity_main.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/packaged_res/accuchek_smartguideDebug/packageAccuchek_smartguideDebugResources/layout/activity_main.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/14f3d0fad9882efd2c248aedb5e83a0ee27468359008e93fa5f0593ad3648dab_0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/14f3d0fad9882efd2c248aedb5e83a0ee27468359008e93fa5f0593ad3648dab_1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/14f3d0fad9882efd2c248aedb5e83a0ee27468359008e93fa5f0593ad3648dab_2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/14f3d0fad9882efd2c248aedb5e83a0ee27468359008e93fa5f0593ad3648dab_3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/14f3d0fad9882efd2c248aedb5e83a0ee27468359008e93fa5f0593ad3648dab_4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/14f3d0fad9882efd2c248aedb5e83a0ee27468359008e93fa5f0593ad3648dab_5.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/AuthActivity$1.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/AuthActivity$2.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/AuthActivity.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/GraphActivity.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/MainActivity$1.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/MainActivity.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/ProfileActivity.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/BleDataCallback.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/BleFactory.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/BleManager$1.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/BleManager$BleManagerListener.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/BleManager.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/BluetoothScanner$1.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/BluetoothScanner$ScanCallbackListener.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/BluetoothScanner.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/GlucoseMonitorService$1.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/GlucoseMonitorService$2.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/GlucoseMonitorService$3.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/GlucoseMonitorService$4.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/GlucoseMonitorService$5.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/GlucoseMonitorService.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/mock/BleMockImpl.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/broadcast/BroadcastReceiver.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/broadcast/BroadcastService.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/db/DBHelper.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/db/DbTools.dex" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/runtime_symbol_list/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/R.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/runtime_symbol_list/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/R.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/stable_resource_ids_file/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/stableIds.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/stable_resource_ids_file/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/stableIds.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/symbol_list_with_package_name/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/package-aware-r.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/symbol_list_with_package_name/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/package-aware-r.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/outputs/logs/manifest-merger-accuchek_smartguide-debug-report.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/outputs/logs/manifest-merger-accuchek_smartguide-debug-report.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/tmp/compileAccuchek_smartguideDebugJavaWithJavac/previous-compilation-data.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/tmp/compileAccuchek_smartguideDebugJavaWithJavac/previous-compilation-data.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/src/main/AndroidManifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/AndroidManifest.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/activity/AuthActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/activity/AuthActivity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/activity/MainActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/activity/MainActivity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/server_connector/ServerConnector.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/server_connector/ServerConnector.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/res/layout/activity_main.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/res/layout/activity_main.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/gradle/gradle-daemon-jvm.properties" beforeDir="false" afterPath="$PROJECT_DIR$/gradle/gradle-daemon-jvm.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/local.properties" beforeDir="false" afterPath="$PROJECT_DIR$/local.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/activity/AuthActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/auth/AuthActivity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/activity/GraphActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/analyze/GraphActivity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/activity/MainActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/main/MainActivity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/activity/ProfileActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/profile/ProfileActivity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/ble/BleDataCallback.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/BleDataCallback.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/ble/BleFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/BleFactory.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/ble/BleManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/BleManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/ble/BluetoothScanner.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/BluetoothScanner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/ble/GlucoseAlarmReceiver.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/mock/GlucoseAlarmReceiver.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/ble/GlucoseMonitorService.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/GlucoseMonitorService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/ble/GlucoseSimulator.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/mock/GlucoseSimulator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/ble/mock/BleMockImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/mock/BleMockImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/broadcast/BroadcastReceiver.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/broadcast/BroadcastReceiver.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/broadcast/BroadcastService.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/broadcast/BroadcastService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/db/DBHelper.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/database/DBHelper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/db/DbTools.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/database/DbTools.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/glucose_analize/GlucosePredictor.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/analyze/GlucosePredictor.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/server_connector/ServerConnector.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/server/ServerConnector.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/tools/DateHelp.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/utils/DateHelp.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/tools/GraphHelper.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/analyze/GraphHelper.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -504,7 +335,7 @@
   <component name="ClangdSettings">
     <option name="formatViaClangd" value="false" />
   </component>
-  <component name="ExecutionTargetManager" SELECTED_TARGET="device_and_snapshot_combo_box_target[LocalEmulator::path=D:\Android\.android\avd\Small_Phone.avd]" />
+  <component name="ExecutionTargetManager" SELECTED_TARGET="device_and_snapshot_combo_box_target[PhysicalDevice::serial=42C9K22924009493]" />
   <component name="ExternalProjectsData">
     <projectState path="$PROJECT_DIR$">
       <ProjectState />
@@ -539,7 +370,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="main" />
+        <entry key="$PROJECT_DIR$" value="Activity-cleaning" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -587,7 +418,7 @@
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
     "com.google.services.firebase.aqiPopupShown": "true",
-    "git-widget-placeholder": "not-real",
+    "git-widget-placeholder": "feature-structure",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "D:/proj/Gluc",
     "project.structure.last.edited": "Project",
@@ -659,7 +490,7 @@
       </Profilers>
       <option name="DEEP_LINK" value="" />
       <option name="ACTIVITY" value="" />
-      <option name="ACTIVITY_CLASS" value="com.test.activity.AuthActivity" />
+      <option name="ACTIVITY_CLASS" value="com.test.feature.auth.AuthActivity" />
       <option name="SEARCH_ACTIVITY_IN_GLOBAL_SCOPE" value="false" />
       <option name="SKIP_ACTIVITY_VALIDATION" value="false" />
       <method v="2">
@@ -840,18 +671,23 @@
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
-    <option name="OPEN_GENERIC_TABS">
+    <option name="RECENT_FILTERS">
       <map>
-        <entry key="7f4ea753-1db9-45b2-bf90-38309e8e3995" value="TOOL_WINDOW" />
+        <entry key="Branch">
+          <value>
+            <list>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="Activity cleaning" />
+                </option>
+              </RecentGroup>
+            </list>
+          </value>
+        </entry>
       </map>
     </option>
     <option name="TAB_STATES">
       <map>
-        <entry key="7f4ea753-1db9-45b2-bf90-38309e8e3995">
-          <value>
-            <State />
-          </value>
-        </entry>
         <entry key="MAIN">
           <value>
             <State>
@@ -860,7 +696,7 @@
                   <entry key="branch">
                     <value>
                       <list>
-                        <option value="not-real" />
+                        <option value="Activity-cleaning" />
                       </list>
                     </value>
                   </entry>
@@ -883,7 +719,8 @@
     <MESSAGE value="Аутентификация через сервер" />
     <MESSAGE value="Graph update" />
     <MESSAGE value="root sendData work now" />
-    <option name="LAST_COMMIT_MESSAGE" value="root sendData work now" />
+    <MESSAGE value="removed mg\dl" />
+    <option name="LAST_COMMIT_MESSAGE" value="removed mg\dl" />
   </component>
   <component name="play_dynamic_filters_status">
     <option name="appIdToCheckInfo">

@@ -3365,7 +3365,6 @@ int id frost 0x7f0800d3
 int id fullscreen_header 0x7f0800d4
 int id ghost_view 0x7f0800d5
 int id ghost_view_holder 0x7f0800d6
-int id glucoseMgdlText 0x7f0800d7
 int id glucoseValueText 0x7f0800d8
 int id gone 0x7f0800d9
 int id graph 0x7f0800da
