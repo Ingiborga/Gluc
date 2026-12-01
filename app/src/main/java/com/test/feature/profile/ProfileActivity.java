@@ -18,7 +18,11 @@ import com.test.core.database.DbTools;
 import com.test.core.server.ServerConnector;
 import com.test.feature.analyze.GraphActivity;
 import com.test.feature.auth.AuthActivity;
+import com.test.feature.auth.data.AuthCallback;
+import com.test.feature.auth.data.AuthData;
 import com.test.feature.main.MainActivity;
+import com.test.feature.profile.data.ProfileCallback;
+import com.test.feature.profile.data.ProfileData;
 
 import java.io.IOException;
 import java.util.List;
@@ -28,29 +32,28 @@ import retrofit2.Callback;
 import retrofit2.Response;
 
 public class ProfileActivity extends AppCompatActivity {
-    private SharedPreferences prefs;
-    private  SharedPreferences.Editor editor;
     TextView upper_limit_glucose;
     TextView lower_limit_glucose;
+    ProfileData profileData;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_account);
-        initPrefs();
+        profileData = new ProfileData(this);
         TextView user_login=findViewById(R.id.user_login);
-        user_login.setText(prefs.getString("username", ""));
+        user_login.setText(profileData.getUsername());
 
         upper_limit_glucose=findViewById(R.id.upper_limit_glucose);
-        upper_limit_glucose.setHint("Верхняя граница: "+prefs.getString("upper_limit_glucose", ""));
+        upper_limit_glucose.setHint("Верхняя граница: "+profileData.getUpperLimit());
 
         lower_limit_glucose=findViewById(R.id.lower_limit_glucose);
-        lower_limit_glucose.setHint("Нижняя граница: "+prefs.getString("lower_limit_glucose", ""));
+        lower_limit_glucose.setHint("Нижняя граница: "+profileData.getLowerLimit());
 
         findViewById(R.id.ottai).setOnClickListener((view)->onRadioButtonClicked(view));
         // устанавливаем обработчики для кнопок
         findViewById(R.id.aidex).setOnClickListener((view)->onRadioButtonClicked(view));
         RadioGroup radioGroup = findViewById(R.id.group);
-        String sensorType = prefs.getString("glucometer", "aidex");
+        String sensorType = profileData.getGlucometer();
         if (sensorType.equals("ottai")) {
             radioGroup.check(R.id.ottai);
         } else {
@@ -81,51 +84,17 @@ public class ProfileActivity extends AppCompatActivity {
             return false;
         });
 
-//отправление на сервер Потом ПЕРЕПИСАТЬ!!!
-        String login = prefs.getString("username","");
+        String login = profileData.getUsername();
         List<ServerConnector.GlucoseRecord> data = DbTools.get_data_to_server(ProfileActivity.this);
-        ServerConnector.SendDataRequest(    getApplicationContext(),login,data, new Callback<ServerConnector.ResponseMessage>() {
-            @Override
-            public void onResponse(Call<ServerConnector.ResponseMessage> call, Response<ServerConnector.ResponseMessage> response) {
-                if (response.isSuccessful() && response.body() != null) {
-                    Log.d("ServerConnector", "Запрос успешно получен");
-                    ServerConnector.ResponseMessage body = response.body();
-
+        ServerConnector.SendDataRequest(
+                getApplicationContext(),
+                login,
+                data,
+                new ProfileCallback(this, body -> {
                     Log.d("ServerConnector", "Access Token: " + body.status);
-
-                }
-                else {
-                    Log.d("ServerConnector", "Код ответа: " + response.code());
-
-                    String errorMessage = "Неизвестная ошибка";
-                    try {
-                        if (response.errorBody() != null) {
-                            errorMessage = response.errorBody().string();
-                            Log.d("ServerConnector", "Тело ошибки: " + errorMessage);
-                        }
-                    } catch (IOException e) {
-                        e.printStackTrace();
-                    }
-
-                    String finalErrorMessage = errorMessage;
-                    runOnUiThread(() -> {
-                        Toast.makeText(ProfileActivity.this,
-                                "Ошибка сервера (код " + response.code() + "): " + finalErrorMessage,
-                                Toast.LENGTH_LONG).show();
-                    });
-                }
-            }
-            @Override
-            public void onFailure(Call<ServerConnector.ResponseMessage> call, Throwable t) {
-                Log.d("ServerConnector", "Запрос не получен");
-                Log.d("ServerConnector", String.valueOf(t.getMessage()));
-                Toast.makeText(ProfileActivity.this, "Ошибка клиента", Toast.LENGTH_SHORT).show();
-            }
-        });
-    }
-    private void initPrefs() {
-        prefs = getSharedPreferences("MyPrefs", MODE_PRIVATE);
-        editor = prefs.edit();
+                    // Обновление UI
+                })
+        );
     }
     public void onRadioButtonClicked(View view) {
         RadioButton radio = (RadioButton) view;
@@ -134,30 +103,15 @@ public class ProfileActivity extends AppCompatActivity {
         // получаем текст нажатой радиокнопки
         String text = radio.getText().toString();
         // Получаем нажатый переключатель
-        switch(text) {
-            case "Ottai":
-                editor.putString("glucometer", "ottai");
-                editor.apply();
-                break;
-            case "Aidex":
-                editor.putString("glucometer", "aidex");
-                editor.apply();
-                break;
-        }
+        profileData.changeGlucometer(text);
     }
     public void ApplySettings(View view){
-        if (String.valueOf(lower_limit_glucose.getText())!=""){
-            editor.putString("lower_limit_glucose", String.valueOf(lower_limit_glucose.getText()));
-        }
-        if (String.valueOf(upper_limit_glucose.getText())!=""){
-            editor.putString("upper_limit_glucose", String.valueOf(upper_limit_glucose.getText()));
-        }
-        editor.apply();
+        ProfileData.changeLimits(String.valueOf(lower_limit_glucose.getText()),String.valueOf(upper_limit_glucose.getText()));
+        Toast.makeText(this, "Настройки сохранены", Toast.LENGTH_SHORT).show();
+
     }
     public void LogoutAcc(View view){
-        prefs.edit().remove("email").apply();
-        prefs.edit().remove("password").apply();
-        editor.apply();
+        profileData.logout();
         startActivity(new Intent(this, AuthActivity.class));
         overridePendingTransition(0, 0);
         finish();

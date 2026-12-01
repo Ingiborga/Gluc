@@ -76,8 +76,9 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e9d47b17-46be-4444-bfa9-1735b34eb0d8" name="Changes" comment="refactor main + auth">
-      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/analyze/data/GraphData.java" afterDir="false" />
+    <list default="true" id="e9d47b17-46be-4444-bfa9-1735b34eb0d8" name="Changes" comment="refactor graph activity">
+      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/profile/data/ProfileCallback.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/profile/data/ProfileData.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.9/executionHistory/executionHistory.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/executionHistory/executionHistory.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.9/executionHistory/executionHistory.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/executionHistory/executionHistory.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.9/fileHashes/fileHashes.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/fileHashes/fileHashes.bin" afterDir="false" />
@@ -88,12 +89,12 @@
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/apk/accuchek_smartguide/debug/app-accuchek_smartguide-debug.apk" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/apk/accuchek_smartguide/debug/app-accuchek_smartguide-debug.apk" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_0/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_0/graph.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_1/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_1/graph.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_2/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_2/graph.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_4/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_4/graph.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_5/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_5/graph.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/packageAccuchek_smartguideDebug/tmp/accuchek_smartguideDebug/dex-renamer-state.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/incremental/packageAccuchek_smartguideDebug/tmp/accuchek_smartguideDebug/dex-renamer-state.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/tmp/compileAccuchek_smartguideDebugJavaWithJavac/previous-compilation-data.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/tmp/compileAccuchek_smartguideDebugJavaWithJavac/previous-compilation-data.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/feature/analyze/GlucosePredictor.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/analyze/data/GlucosePredictor.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/feature/analyze/GraphActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/analyze/GraphActivity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/feature/profile/ProfileActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/profile/ProfileActivity.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -496,7 +497,8 @@
     <MESSAGE value="removed mg\dl" />
     <MESSAGE value="made core and feature" />
     <MESSAGE value="refactor main + auth" />
-    <option name="LAST_COMMIT_MESSAGE" value="refactor main + auth" />
+    <MESSAGE value="refactor graph activity" />
+    <option name="LAST_COMMIT_MESSAGE" value="refactor graph activity" />
   </component>
   <component name="play_dynamic_filters_status">
     <option name="appIdToCheckInfo">
