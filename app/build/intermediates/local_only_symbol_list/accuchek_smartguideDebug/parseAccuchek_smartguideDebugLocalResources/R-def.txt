@@ -24,7 +24,6 @@ id contentLayout
 id editTextTextEmailAddress
 id editTextTextPassword
 id editTextTextUsername
-id glucoseMgdlText
 id glucoseValueText
 id group
 id he_glucose

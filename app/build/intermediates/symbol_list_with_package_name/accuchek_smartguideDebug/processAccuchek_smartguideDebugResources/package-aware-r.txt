@@ -3366,7 +3366,6 @@ id frost
 id fullscreen_header
 id ghost_view
 id ghost_view_holder
-id glucoseMgdlText
 id glucoseValueText
 id gone
 id graph

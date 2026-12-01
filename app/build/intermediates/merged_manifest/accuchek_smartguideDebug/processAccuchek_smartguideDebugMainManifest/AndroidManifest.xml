@@ -17,6 +17,8 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
     <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
 
     <permission
         android:name="com.test.glucn.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
@@ -34,13 +36,13 @@
         android:theme="@style/Theme.AppCompat.Light.DarkActionBar"
         android:usesCleartextTraffic="true" > <!-- ← ГЛАВНОЕ: ДОБАВЬТЕ ЭТУ СТРОКУ -->
         <activity
-            android:name="com.test.activity.MainActivity"
+            android:name="com.test.feature.main.MainActivity"
             android:exported="false" />
         <activity
-            android:name="com.test.activity.ProfileActivity"
+            android:name="com.test.feature.profile.ProfileActivity"
             android:exported="false" />
         <activity
-            android:name="com.test.activity.AuthActivity"
+            android:name="com.test.feature.auth.AuthActivity"
             android:exported="true" >
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -49,17 +51,24 @@
             </intent-filter>
         </activity>
         <activity
-            android:name="com.test.activity.GraphActivity"
+            android:name="com.test.feature.analyze.GraphActivity"
             android:exported="false" />
 
         <service
-            android:name="com.test.broadcast.BroadcastService"
+            android:name="com.test.core.broadcast.BroadcastService"
             android:enabled="true"
             android:exported="false"
             android:foregroundServiceType="dataSync" />
 
         <receiver
-            android:name="com.test.broadcast.BroadcastReceiver"
+            android:name="com.test.core.ble.mock.GlucoseAlarmReceiver"
+            android:exported="false" >
+            <intent-filter>
+                <action android:name="com.test.glucn.GLUCOSE_TICK" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.test.core.broadcast.BroadcastReceiver"
             android:exported="true" >
             <intent-filter>
                 <action android:name="com.librelink.app.ThirdPartyIntegration.GLUCOSE_READING" />
