@@ -1,4 +1,4 @@
-package com.test.feature.analyze;
+package com.test.feature.analyze.data;
 
 import android.content.Context;
 import android.content.SharedPreferences;

@@ -19,6 +19,9 @@ import com.github.mikephil.charting.charts.LineChart;
 import com.github.mikephil.charting.data.Entry;
 import com.github.mikephil.charting.data.LineData;
 import com.github.mikephil.charting.data.LineDataSet;
+import com.test.feature.analyze.data.GlucosePredictor;
+import com.test.feature.analyze.data.GraphData;
+import com.test.feature.auth.data.AuthData;
 import com.test.feature.main.MainActivity;
 import com.test.feature.profile.ProfileActivity;
 import com.test.core.utils.DateHelp;
@@ -36,15 +39,12 @@ public class GraphActivity extends AppCompatActivity {
     private LineChart chartView;
     private ArrayList<String> labels = new ArrayList<>();
     private boolean isPredictAdded = false;
-    private SharedPreferences prefs;
-    private void initPrefs() {
-        prefs = getSharedPreferences("MyPrefs", MODE_PRIVATE);
-    }
+    private GraphData graphData;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_statistics);
-        initPrefs();
+        graphData = new GraphData(this);
 
 // Инициализация графика
         chartView = findViewById(R.id.chart_view);
@@ -90,8 +90,8 @@ public class GraphActivity extends AppCompatActivity {
         GraphHelper.points_settings(dataSet);
         LineData lineData = new LineData(dataSet);
         GraphHelper.Chart_settings(chartView,labels,lineData);
-        chartView.getAxisLeft().addLimitLine(GraphHelper.add_extr_graph(prefs.getString("lower_limit_glucose","4"), "Нижняя граница"));
-        chartView.getAxisLeft().addLimitLine(GraphHelper.add_extr_graph(prefs.getString("upper_limit_glucose","10"), "Верхняя граница"));
+        chartView.getAxisLeft().addLimitLine(GraphHelper.add_extr_graph(GraphData.getLowerLimit(), "Нижняя граница"));
+        chartView.getAxisLeft().addLimitLine(GraphHelper.add_extr_graph(GraphData.getUpperLimit(), "Верхняя граница"));
 
         GraphHelper.set_size_x(chartView,entries);
         GraphHelper.set_size_y(chartView,entries);
@@ -124,7 +124,7 @@ public class GraphActivity extends AppCompatActivity {
 
         try {
             float he_value = Float.parseFloat(text);
-            float gluc_now = prefs.getFloat("last_glucose_Mmoll", -1f);
+            float gluc_now = GraphData.GetLastGlucose();
             if (gluc_now <= 0) {
                 Toast.makeText(this, "Нет данных о текущей глюкозе", Toast.LENGTH_SHORT).show();
                 return;

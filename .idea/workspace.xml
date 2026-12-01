@@ -76,35 +76,24 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e9d47b17-46be-4444-bfa9-1735b34eb0d8" name="Changes" comment="made core and feature">
-      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/auth/data/AuthCallback.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/auth/data/AuthData.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/main/data/GlucoseData.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/main/data/GlucoseSource.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/main/data/MainData.java" afterDir="false" />
+    <list default="true" id="e9d47b17-46be-4444-bfa9-1735b34eb0d8" name="Changes" comment="refactor main + auth">
+      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/analyze/data/GraphData.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.9/executionHistory/executionHistory.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/executionHistory/executionHistory.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.9/executionHistory/executionHistory.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/executionHistory/executionHistory.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.9/fileHashes/fileHashes.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/fileHashes/fileHashes.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.9/fileHashes/fileHashes.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/fileHashes/fileHashes.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.9/fileHashes/resourceHashesCache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/fileHashes/resourceHashesCache.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/file-system.probe" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/file-system.probe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/apk/accuchek_smartguide/debug/app-accuchek_smartguide-debug.apk" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/apk/accuchek_smartguide/debug/app-accuchek_smartguide-debug.apk" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_0/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_0/graph.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_1/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_1/graph.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_2/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_2/graph.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_3/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_3/graph.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_4/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_4/graph.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_5/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_5/graph.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/10/classes.dex" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/10/classes.dex" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/15/classes.dex" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/15/classes.dex" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/packageAccuchek_smartguideDebug/tmp/accuchek_smartguideDebug/dex-renamer-state.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/incremental/packageAccuchek_smartguideDebug/tmp/accuchek_smartguideDebug/dex-renamer-state.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/tmp/compileAccuchek_smartguideDebugJavaWithJavac/previous-compilation-data.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/tmp/compileAccuchek_smartguideDebugJavaWithJavac/previous-compilation-data.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/mock/GlucoseSimulator.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/mock/GlucoseSimulator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/feature/auth/AuthActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/auth/AuthActivity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/feature/main/MainActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/main/MainActivity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/feature/analyze/GlucosePredictor.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/analyze/data/GlucosePredictor.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/feature/analyze/GraphActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/analyze/GraphActivity.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -506,7 +495,8 @@
     <MESSAGE value="root sendData work now" />
     <MESSAGE value="removed mg\dl" />
     <MESSAGE value="made core and feature" />
-    <option name="LAST_COMMIT_MESSAGE" value="made core and feature" />
+    <MESSAGE value="refactor main + auth" />
+    <option name="LAST_COMMIT_MESSAGE" value="refactor main + auth" />
   </component>
   <component name="play_dynamic_filters_status">
     <option name="appIdToCheckInfo">
