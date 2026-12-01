@@ -72,7 +72,6 @@ public class GlucoseSimulator {
         Log.d(TAG, "Next glucose tick scheduled at " + triggerAt);
     }
 
-    /** Остановка */
     public static void stop(Context context) {
         AlarmManager am = (AlarmManager) context.getSystemService(Context.ALARM_SERVICE);
         if (am == null) return;

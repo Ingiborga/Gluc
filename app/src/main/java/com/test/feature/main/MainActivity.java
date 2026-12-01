@@ -8,6 +8,8 @@ import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
 import android.os.Build;
 import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
 import android.widget.TextView;
 import android.widget.Toast;
 import android.util.Log;
@@ -18,6 +20,10 @@ import androidx.core.content.ContextCompat;
 
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.test.R;
+import com.test.feature.auth.data.AuthData;
+import com.test.feature.main.data.GlucoseData;
+import com.test.feature.main.data.GlucoseSource;
+import com.test.feature.main.data.MainData;
 import com.test.feature.profile.ProfileActivity;
 import com.test.core.ble.BleDataCallback;
 import com.test.core.ble.mock.GlucoseSimulator;
@@ -35,29 +41,34 @@ public class MainActivity extends AppCompatActivity {
     private TextView timestampText;
     private TextView statusText;
     private SharedPreferences prefs;
-    private  SharedPreferences.Editor editor;
-    private void initPrefs() {
-        prefs = getSharedPreferences("MyPrefs", MODE_PRIVATE);
-        editor = prefs.edit();
-    }
+    private final Handler main = new Handler(Looper.getMainLooper());
+    private GlucoseSource glucoseSource;
+    private MainData mainData;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
-        glucoseValueText = findViewById(R.id.glucoseValueText);//сюда приходит глюкоза
-        initPrefs();
+        glucoseSource = new GlucoseSource(getApplicationContext());
+
+        glucoseValueText = findViewById(R.id.glucoseValueText);
+        mainData = new MainData(this);
 
         timestampText = findViewById(R.id.timestampText);
         statusText = findViewById(R.id.statusText);
-        if (prefs.contains("last_glucose_timestamp")){
-            glucoseValueText.setText(String.format(Locale.US, "%.1f", prefs.getFloat("last_glucose_Mmoll", 0)));
-            long timestamp = prefs.getLong("timestamp", System.currentTimeMillis());
+        float curr_gluc = MainData.GetLastGlucose();
+
+        if (curr_gluc>0){
+            glucoseValueText.setText(String.format(Locale.US, "%.1f", curr_gluc));
+            long timestamp = MainData.GetLastGlucoseTimestamp();
             SimpleDateFormat sdf = new SimpleDateFormat("HH:mm:ss", Locale.getDefault());
             timestampText.setText("Last update: " + sdf.format(new Date(timestamp)));
         }
-
-        editor.putInt("last_send_data_id", 0);
-        editor.apply();
+        else {
+            glucoseValueText.setText(String.format(Locale.US, "%.1f", "???"));
+            long timestamp = 000000;
+            SimpleDateFormat sdf = new SimpleDateFormat("HH:mm:ss", Locale.getDefault());
+            timestampText.setText("Last update: " + sdf.format(new Date(timestamp)));
+        }
 
         BottomNavigationView bottomNavigationView = findViewById(R.id.bottomNavigationView);
         bottomNavigationView.setSelectedItemId(R.id.action_glucose);
@@ -81,22 +92,15 @@ public class MainActivity extends AppCompatActivity {
             }
             return false;
         });
-        GlucoseSimulator.start(getApplicationContext(), new BleDataCallback() {
-            @Override
-            public void onGlucoseDataReceived(float glucoseValue, long timestamp) {
-                // Данные уже сохранены в БД внутри GlucoseAlarmReceiver
-                runOnUiThread(() -> updateGlucoseDisplay(glucoseValue, timestamp));
+        glucoseSource.start(new GlucoseData() {
+            @Override public void onGlucose(float mmol, long ts) {
+                main.post(() -> updateGlucoseDisplay(mmol, ts));
             }
-
-            @Override
-            public void onDeviceStatusChanged(String status) {
-                runOnUiThread(() -> {
+            @Override public void onStatus(String status) {
+                main.post(() -> {
                     if (statusText != null) statusText.setText("Status: " + status);
                 });
             }
-
-            @Override public void onError(String error) { }
-            @Override public void onDeviceFound(String n, String a, int r) { }
         });
         checkPermissions();
 

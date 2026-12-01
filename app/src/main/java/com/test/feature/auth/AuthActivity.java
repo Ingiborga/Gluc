@@ -2,7 +2,6 @@ package com.test.feature.auth;
 
 import android.annotation.SuppressLint;
 import android.content.Intent;
-import android.content.SharedPreferences;
 import android.os.Build;
 import android.os.Bundle;
 import android.util.Log;
@@ -12,6 +11,8 @@ import android.widget.RadioButton;
 import android.widget.RadioGroup;
 import android.widget.Toast;
 
+import com.test.feature.auth.data.AuthCallback;
+import com.test.feature.auth.data.AuthData;
 import retrofit2.Callback;
 import retrofit2.Response;
 import retrofit2.Call;
@@ -23,25 +24,19 @@ import com.test.core.server.ServerConnector;
 
 import com.test.R;
 import com.test.core.broadcast.BroadcastService;
-import com.test.core.database.DBHelper;
-import com.test.core.database.DbTools;
 
 import java.io.IOException;
 
 public class AuthActivity extends AppCompatActivity {
 
-    private SharedPreferences prefs;
     //private BroadcastReceiver libreReceiver;
+    private AuthData authData;
 
-    private  SharedPreferences.Editor editor;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_login);
-        initPrefs();
-        DBHelper dbHelper = new DBHelper(this);
-
-        DbTools.init(dbHelper);
+        authData = new AuthData(this);
         /*libreReceiver = new BroadcastReceiver();
         IntentFilter filter = new IntentFilter();
         filter.addAction("com.librelink.app.ThirdPartyIntegration.GLUCOSE_READING");
@@ -58,34 +53,23 @@ public class AuthActivity extends AppCompatActivity {
         } else {
             startService(serviceIntent);
         }
-
-        if (prefs.contains("email")) {
-            // Настройки есть
+        //проверка авторизации
+        if (AuthData.isAuthorized()) {
             navigateToMain();
+            return;
         }
         //radiogroup
         findViewById(R.id.ottai).setOnClickListener((view)->onRadioButtonSensorClicked(view));
         // устанавливаем обработчики для кнопок
         findViewById(R.id.aidex).setOnClickListener((view)->onRadioButtonSensorClicked(view));
     }
-    private void initPrefs() {
-        prefs = getSharedPreferences("MyPrefs", MODE_PRIVATE);
-        editor = prefs.edit();
-    }
+
     public void onRadioButtonSensorClicked(View view) {
         RadioButton radio = (RadioButton) view;
         // если переключатель отмечен
         // получаем текст нажатой радиокнопки
         String text = radio.getText().toString();
-        // Получаем нажатый переключатель
-        switch(text) {
-            case "Ottai":
-                editor.putString("glucometer", "ottai");
-                break;
-            case "Aidex":
-                editor.putString("glucometer", "aidex");
-                break;
-        }
+        authData.setGLucometer(text);
     }
     public String log_or_auth(View view) {
         RadioGroup radio = findViewById(R.id.login_auth);        // если переключатель отмечен
@@ -131,120 +115,21 @@ public class AuthActivity extends AppCompatActivity {
                     Toast.makeText(this, "Введите Имя", Toast.LENGTH_SHORT).show();
                     return;
                 }
-                ServerConnector.RegisterRequest(mailtext, passtext, nametext, new Callback<ServerConnector.ResponseMessage>() {
-                    @Override
-                    public void onResponse(Call<ServerConnector.ResponseMessage> call, Response<ServerConnector.ResponseMessage> response) {
-                        if (response.isSuccessful() && response.body() != null) {
-                            Log.d("ServerConnector", "Запрос успешно получен");
-                            ServerConnector.ResponseMessage body = response.body();
-
-                            Log.d("ServerConnector", "Access Token: " + body.access_token);
-                            Log.d("ServerConnector", "User ID: " + body.user_id);
-                            Log.d("ServerConnector", "Name: " + body.name);
-
-                            editor.putString("email", user_email.getText().toString());
-                            editor.putString("password", user_pass.getText().toString());
-                            editor.putString("username", user_name.getText().toString());
-                            editor.putString("lower_limit_glucose", "5");
-                            editor.putString("upper_limit_glucose", "10");
-                            editor.putString("access_token", body.access_token);
-                            editor.apply();
+                ServerConnector.RegisterRequest(mailtext, passtext, nametext,
+                        new AuthCallback(this, body -> {
+                            AuthData.loginUser(nametext, mailtext, passtext, body.access_token);
                             navigateToMain();
-                        }
-                        else {
-                            Log.d("ServerConnector", "Код ответа: " + response.code());
-
-                            String errorMessage = "Неизвестная ошибка";
-                            try {
-                                if (response.errorBody() != null) {
-                                    errorMessage = response.errorBody().string();
-                                    Log.d("ServerConnector", "Тело ошибки: " + errorMessage);
-                                }
-                            } catch (IOException e) {
-                                e.printStackTrace();
-                            }
-
-                            String finalErrorMessage = errorMessage;
-                            runOnUiThread(() -> {
-                                Toast.makeText(AuthActivity.this,
-                                        "Ошибка сервера (код " + response.code() + "): " + finalErrorMessage,
-                                        Toast.LENGTH_LONG).show();
-                            });
-                        }
-                    }
-
-                    @Override
-                    public void onFailure(Call<ServerConnector.ResponseMessage> call, Throwable t) {
-                        Log.d("ServerConnector", "Запрос не получен");
-                        Log.d("ServerConnector", String.valueOf(t.getMessage()));
-                        Toast.makeText(AuthActivity.this, "Ошибка клиента", Toast.LENGTH_SHORT).show();
-                    }
-                });
-                editor.putString("email", user_email.getText().toString());
-                editor.putString("password", user_pass.getText().toString());
-                editor.putString("username", user_name.getText().toString());
-                editor.putString("lower_limit_glucose", "5");
-                editor.putString("upper_limit_glucose", "10");
-                editor.apply();
+                        }));
+                //КОСТЫЛЬЬ
+                String access_token = "kowefjpkowmvpowskvgko";
+                AuthData.registUser(nametext,mailtext,passtext,access_token);
                 navigateToMain();
                 break;
             case "Вход":
-                ServerConnector.LoginRequest(mailtext, passtext, new Callback<ServerConnector.ResponseMessage>() {
-                    @Override
-                    public void onResponse(Call<ServerConnector.ResponseMessage> call, Response<ServerConnector.ResponseMessage> response) {
-                        if (response.isSuccessful() && response.body() != null) {
-                            Log.d("ServerConnector", "Запрос успешно получен");
-                            ServerConnector.ResponseMessage body = response.body();
-
-                            Log.d("ServerConnector", "Access Token: " + body.access_token);
-                            Log.d("ServerConnector", "User ID: " + body.user_id);
-                            Log.d("ServerConnector", "Name: " + body.name);
-
-                            editor.putString("email", user_email.getText().toString());
-                            editor.putString("password", user_pass.getText().toString());
-                            editor.putString("username", user_name.getText().toString());
-                            editor.putString("lower_limit_glucose", "5");
-                            editor.putString("upper_limit_glucose", "10");
-
-                            editor.apply();
-                            navigateToMain();
-                        }
-                        else {
-                            Log.d("ServerConnector", "Код ответа: " + response.code());
-
-                            String errorMessage = "Неизвестная ошибка";
-                            try {
-                                if (response.errorBody() != null) {
-                                    errorMessage = response.errorBody().string();
-                                    Log.d("ServerConnector", "Тело ошибки: " + errorMessage);
-                                }
-                            } catch (IOException e) {
-                                e.printStackTrace();
-                            }
-
-                            String finalErrorMessage = errorMessage;
-                            runOnUiThread(() -> {
-                                Toast.makeText(AuthActivity.this,
-                                        "Ошибка сервера (код " + response.code() + "): " + finalErrorMessage,
-                                        Toast.LENGTH_LONG).show();
-                            });
-                        }
-                    }
-                    @Override
-                    public void onFailure(Call<ServerConnector.ResponseMessage> call, Throwable t) {
-                        Log.d("ServerConnector", "Запрос не получен");
-                        Log.d("ServerConnector", String.valueOf(t.getMessage()));
-                        Toast.makeText(AuthActivity.this, "Ошибка клиента", Toast.LENGTH_SHORT).show();
-
-                    }
-                });
-                editor.putString("email", user_email.getText().toString());
-                editor.putString("password", user_pass.getText().toString());
-                editor.putString("username", user_name.getText().toString());
-                editor.putString("lower_limit_glucose", "5");
-                editor.putString("upper_limit_glucose", "10");
-                editor.apply();
-                navigateToMain();
+                ServerConnector.LoginRequest(mailtext, passtext, new AuthCallback(this, body -> {
+                    AuthData.loginUser(nametext, mailtext, passtext, body.access_token);
+                    navigateToMain();
+                }));
                 break;
             default:
                 Toast.makeText(this, "Выберите действие", Toast.LENGTH_SHORT).show();
@@ -260,10 +145,8 @@ public class AuthActivity extends AppCompatActivity {
     }
     @SuppressLint("UnspecifiedRegisterReceiverFlag")
     @Override
-    protected void onResume() {//при запуске страницы запускаются сервисы по чтению глюкозы
+    protected void onResume() {
         super.onResume();
-
-
     }
     @Override
     protected void onPause() {

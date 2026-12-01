@@ -76,250 +76,35 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e9d47b17-46be-4444-bfa9-1735b34eb0d8" name="Changes" comment="removed mg\dl">
-      <change beforePath="$PROJECT_DIR$/.gradle/8.9/checksums/checksums.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/checksums/checksums.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.9/checksums/md5-checksums.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/checksums/md5-checksums.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.9/checksums/sha1-checksums.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/checksums/sha1-checksums.bin" afterDir="false" />
+    <list default="true" id="e9d47b17-46be-4444-bfa9-1735b34eb0d8" name="Changes" comment="made core and feature">
+      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/auth/data/AuthCallback.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/auth/data/AuthData.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/main/data/GlucoseData.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/main/data/GlucoseSource.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/main/data/MainData.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.9/executionHistory/executionHistory.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/executionHistory/executionHistory.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.9/executionHistory/executionHistory.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/executionHistory/executionHistory.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.9/fileHashes/fileHashes.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/fileHashes/fileHashes.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.9/fileHashes/fileHashes.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/fileHashes/fileHashes.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.9/fileHashes/resourceHashesCache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/fileHashes/resourceHashesCache.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/deploymentTargetSelector.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/deploymentTargetSelector.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/file-system.probe" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/file-system.probe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/apk/accuchek_smartguide/debug/app-accuchek_smartguide-debug.apk" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/apk/accuchek_smartguide/debug/app-accuchek_smartguide-debug.apk" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/R.jar" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/R.jar" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_0/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_0/graph.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_1/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_1/graph.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_2/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_2/graph.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_3/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_3/graph.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_4/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_4/graph.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_5/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_5/graph.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/0/classes.dex" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/0/classes.dex" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/10/classes.dex" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/10/classes.dex" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/11/classes.dex" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/15/classes.dex" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/15/classes.dex" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/5/classes.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/dex_archive_input_jar_hashes/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/dex_archive_input_jar_hashes/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/compile-file-map.properties" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/compile-file-map.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-af/values-af.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-am/values-am.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ar/values-ar.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-as/values-as.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-az/values-az.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-b+es+419/values-b+es+419.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-b+sr+Latn/values-b+sr+Latn.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-be/values-be.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-bg/values-bg.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-bn/values-bn.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-bs/values-bs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ca/values-ca.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-cs/values-cs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-da/values-da.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-de/values-de.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-el/values-el.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-en-rAU/values-en-rAU.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-en-rCA/values-en-rCA.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-en-rGB/values-en-rGB.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-en-rIN/values-en-rIN.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-en-rXC/values-en-rXC.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-es-rUS/values-es-rUS.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-es/values-es.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-et/values-et.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-eu/values-eu.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-fa/values-fa.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-fi/values-fi.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-fr-rCA/values-fr-rCA.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-fr/values-fr.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-gl/values-gl.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-gu/values-gu.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-h320dp-port-v13/values-h320dp-port-v13.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-h360dp-land-v13/values-h360dp-land-v13.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-h480dp-land-v13/values-h480dp-land-v13.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-h550dp-port-v13/values-h550dp-port-v13.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-h720dp-v13/values-h720dp-v13.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-hdpi-v4/values-hdpi-v4.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-hi/values-hi.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-hr/values-hr.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-hu/values-hu.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-hy/values-hy.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-in/values-in.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-is/values-is.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-it/values-it.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-iw/values-iw.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ja/values-ja.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ka/values-ka.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-kk/values-kk.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-km/values-km.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-kn/values-kn.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ko/values-ko.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ky/values-ky.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-land/values-land.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-large-v4/values-large-v4.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ldltr-v21/values-ldltr-v21.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ldrtl-v17/values-ldrtl-v17.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-lo/values-lo.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-lt/values-lt.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-lv/values-lv.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-mk/values-mk.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ml/values-ml.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-mn/values-mn.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-mr/values-mr.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ms/values-ms.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-my/values-my.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-nb/values-nb.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ne/values-ne.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-night-v8/values-night-v8.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-nl/values-nl.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-or/values-or.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-pa/values-pa.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-pl/values-pl.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-port/values-port.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-pt-rBR/values-pt-rBR.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-pt-rPT/values-pt-rPT.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-pt/values-pt.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ro/values-ro.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ru/values-ru.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-si/values-si.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-sk/values-sk.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-sl/values-sl.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-small-v4/values-small-v4.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-sq/values-sq.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-sr/values-sr.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-sv/values-sv.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-sw/values-sw.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-sw600dp-v13/values-sw600dp-v13.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ta/values-ta.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-te/values-te.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-th/values-th.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-tl/values-tl.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-tr/values-tr.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-uk/values-uk.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-ur/values-ur.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-uz/values-uz.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v16/values-v16.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v17/values-v17.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v18/values-v18.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v21/values-v21.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v22/values-v22.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v23/values-v23.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v24/values-v24.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v25/values-v25.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v26/values-v26.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v28/values-v28.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v31/values-v31.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-v34/values-v34.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-vi/values-vi.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-w320dp-land-v13/values-w320dp-land-v13.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-w360dp-port-v13/values-w360dp-port-v13.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-w400dp-port-v13/values-w400dp-port-v13.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-w600dp-land-v13/values-w600dp-land-v13.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-watch-v20/values-watch-v20.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-watch-v21/values-watch-v21.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-xlarge-v4/values-xlarge-v4.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-zh-rCN/values-zh-rCN.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-zh-rHK/values-zh-rHK.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-zh-rTW/values-zh-rTW.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values-zu/values-zu.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/merged.dir/values/values.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/packageAccuchek_smartguideDebugResources/compile-file-map.properties" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/packageAccuchek_smartguideDebugResources/compile-file-map.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/accuchek_smartguideDebug/packageAccuchek_smartguideDebugResources/merged.dir/values/values.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/packageAccuchek_smartguideDebug/tmp/accuchek_smartguideDebug/dex-renamer-state.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/incremental/packageAccuchek_smartguideDebug/tmp/accuchek_smartguideDebug/dex-renamer-state.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/packageAccuchek_smartguideDebug/tmp/accuchek_smartguideDebug/zip-cache/androidResources" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/incremental/packageAccuchek_smartguideDebug/tmp/accuchek_smartguideDebug/zip-cache/androidResources" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/AuthActivity$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/AuthActivity$2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/AuthActivity.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/GraphActivity.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/MainActivity$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/MainActivity.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/activity/ProfileActivity.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/BleDataCallback.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/BleFactory.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/BleManager$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/BleManager$BleManagerListener.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/BleManager.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/BluetoothScanner$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/BluetoothScanner$ScanCallbackListener.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/BluetoothScanner.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/GlucoseMonitorService$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/GlucoseMonitorService$2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/GlucoseMonitorService$3.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/GlucoseMonitorService$4.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/GlucoseMonitorService$5.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/GlucoseMonitorService.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/ble/mock/BleMockImpl.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/broadcast/BroadcastReceiver.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/broadcast/BroadcastService.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/db/DBHelper.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/javac/accuchek_smartguideDebug/compileAccuchek_smartguideDebugJavaWithJavac/classes/com/test/db/DbTools.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/linked_resources_binary_format/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/linked-resources-binary-format-accuchek_smartguideDebug.ap_" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/linked_resources_binary_format/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/linked-resources-binary-format-accuchek_smartguideDebug.ap_" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/local_only_symbol_list/accuchek_smartguideDebug/parseAccuchek_smartguideDebugLocalResources/R-def.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/local_only_symbol_list/accuchek_smartguideDebug/parseAccuchek_smartguideDebugLocalResources/R-def.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/manifest_merge_blame_file/accuchek_smartguideDebug/processAccuchek_smartguideDebugMainManifest/manifest-merger-blame-accuchek_smartguide-debug-report.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/manifest_merge_blame_file/accuchek_smartguideDebug/processAccuchek_smartguideDebugMainManifest/manifest-merger-blame-accuchek_smartguide-debug-report.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/merged_manifest/accuchek_smartguideDebug/processAccuchek_smartguideDebugMainManifest/AndroidManifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/merged_manifest/accuchek_smartguideDebug/processAccuchek_smartguideDebugMainManifest/AndroidManifest.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/merged_manifests/accuchek_smartguideDebug/processAccuchek_smartguideDebugManifest/AndroidManifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/merged_manifests/accuchek_smartguideDebug/processAccuchek_smartguideDebugManifest/AndroidManifest.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/merged_res/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/layout_activity_main.xml.flat" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/merged_res/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/layout_activity_main.xml.flat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/merged_res_blame_folder/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/out/single/mergeAccuchek_smartguideDebugResources.json" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/merged_res_blame_folder/accuchek_smartguideDebug/mergeAccuchek_smartguideDebugResources/out/single/mergeAccuchek_smartguideDebugResources.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/packaged_manifests/accuchek_smartguideDebug/processAccuchek_smartguideDebugManifestForPackage/AndroidManifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/packaged_manifests/accuchek_smartguideDebug/processAccuchek_smartguideDebugManifestForPackage/AndroidManifest.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/packaged_res/accuchek_smartguideDebug/packageAccuchek_smartguideDebugResources/layout/activity_main.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/packaged_res/accuchek_smartguideDebug/packageAccuchek_smartguideDebugResources/layout/activity_main.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/14f3d0fad9882efd2c248aedb5e83a0ee27468359008e93fa5f0593ad3648dab_0.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/14f3d0fad9882efd2c248aedb5e83a0ee27468359008e93fa5f0593ad3648dab_1.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/14f3d0fad9882efd2c248aedb5e83a0ee27468359008e93fa5f0593ad3648dab_2.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/14f3d0fad9882efd2c248aedb5e83a0ee27468359008e93fa5f0593ad3648dab_3.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/14f3d0fad9882efd2c248aedb5e83a0ee27468359008e93fa5f0593ad3648dab_4.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/14f3d0fad9882efd2c248aedb5e83a0ee27468359008e93fa5f0593ad3648dab_5.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/AuthActivity$1.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/AuthActivity$2.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/AuthActivity.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/GraphActivity.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/MainActivity$1.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/MainActivity.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/activity/ProfileActivity.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/BleDataCallback.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/BleFactory.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/BleManager$1.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/BleManager$BleManagerListener.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/BleManager.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/BluetoothScanner$1.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/BluetoothScanner$ScanCallbackListener.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/BluetoothScanner.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/GlucoseMonitorService$1.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/GlucoseMonitorService$2.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/GlucoseMonitorService$3.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/GlucoseMonitorService$4.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/GlucoseMonitorService$5.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/GlucoseMonitorService.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/ble/mock/BleMockImpl.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/broadcast/BroadcastReceiver.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/broadcast/BroadcastService.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/db/DBHelper.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/project_dex_archive/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/com/test/db/DbTools.dex" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/runtime_symbol_list/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/R.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/runtime_symbol_list/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/R.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/stable_resource_ids_file/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/stableIds.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/stable_resource_ids_file/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/stableIds.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/symbol_list_with_package_name/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/package-aware-r.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/symbol_list_with_package_name/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/package-aware-r.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/outputs/logs/manifest-merger-accuchek_smartguide-debug-report.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/outputs/logs/manifest-merger-accuchek_smartguide-debug-report.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/build/tmp/compileAccuchek_smartguideDebugJavaWithJavac/previous-compilation-data.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/tmp/compileAccuchek_smartguideDebugJavaWithJavac/previous-compilation-data.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/AndroidManifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/AndroidManifest.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/activity/AuthActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/auth/AuthActivity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/activity/GraphActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/analyze/GraphActivity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/activity/MainActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/main/MainActivity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/activity/ProfileActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/profile/ProfileActivity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/ble/BleDataCallback.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/BleDataCallback.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/ble/BleFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/BleFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/ble/BleManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/BleManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/ble/BluetoothScanner.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/BluetoothScanner.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/ble/GlucoseAlarmReceiver.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/mock/GlucoseAlarmReceiver.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/ble/GlucoseMonitorService.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/GlucoseMonitorService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/ble/GlucoseSimulator.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/mock/GlucoseSimulator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/ble/mock/BleMockImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/mock/BleMockImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/broadcast/BroadcastReceiver.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/broadcast/BroadcastReceiver.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/broadcast/BroadcastService.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/broadcast/BroadcastService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/db/DBHelper.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/database/DBHelper.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/db/DbTools.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/database/DbTools.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/glucose_analize/GlucosePredictor.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/analyze/GlucosePredictor.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/server_connector/ServerConnector.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/server/ServerConnector.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/tools/DateHelp.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/utils/DateHelp.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/tools/GraphHelper.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/analyze/GraphHelper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/mock/GlucoseSimulator.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/mock/GlucoseSimulator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/feature/auth/AuthActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/auth/AuthActivity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/feature/main/MainActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/main/MainActivity.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -403,30 +188,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Android App.app.executor": "Run",
-    "CidrDebugProfileConversion": "true",
-    "Gradle.Configure Daemon JVM Criteria.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "cf.first.check.clang-format": "false",
-    "cidr.known.project.marker": "true",
-    "com.google.services.firebase.aqiPopupShown": "true",
-    "git-widget-placeholder": "feature-structure",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/proj/Gluc",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.17",
-    "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "reference.settingsdialog.project.gradle"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Android App.app.executor&quot;: &quot;Run&quot;,
+    &quot;CidrDebugProfileConversion&quot;: &quot;true&quot;,
+    &quot;Gradle.Configure Daemon JVM Criteria.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;com.google.services.firebase.aqiPopupShown&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature-structure&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/proj/Gluc&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.17&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.project.gradle&quot;
   }
-}]]></component>
+}</component>
   <component name="PsdUISettings">
     <option name="LAST_EDITED_BUILD_TYPE" value="release" />
   </component>
@@ -720,7 +505,8 @@
     <MESSAGE value="Graph update" />
     <MESSAGE value="root sendData work now" />
     <MESSAGE value="removed mg\dl" />
-    <option name="LAST_COMMIT_MESSAGE" value="removed mg\dl" />
+    <MESSAGE value="made core and feature" />
+    <option name="LAST_COMMIT_MESSAGE" value="made core and feature" />
   </component>
   <component name="play_dynamic_filters_status">
     <option name="appIdToCheckInfo">
