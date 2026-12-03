@@ -21,6 +21,12 @@ public class GlucoseSource {
             @Override public void onDeviceStatusChanged(String s) {
                 observer.onStatus(s);
             }
+
+            @Override
+            public void onCurrentGlucose(float mmol, long ts) {
+
+            }
+
             @Override public void onError(String e) { }
             @Override public void onDeviceFound(String n, String a, int r) { }
         });

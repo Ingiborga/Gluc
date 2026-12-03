@@ -7,6 +7,8 @@ public interface BleDataCallback {
     // Когда изменился статус подключения
     void onDeviceStatusChanged(String status);
 
+    void onCurrentGlucose(float mmol, long ts);
+
     // Когда произошла ошибка
     void onError(String error);
 

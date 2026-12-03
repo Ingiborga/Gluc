@@ -2,20 +2,17 @@ package com.test.feature.auth;
 
 import android.annotation.SuppressLint;
 import android.content.Intent;
-import android.os.Build;
 import android.os.Bundle;
-import android.util.Log;
 import android.view.View;
 import android.widget.EditText;
 import android.widget.RadioButton;
 import android.widget.RadioGroup;
 import android.widget.Toast;
 
+import com.test.core.ble.BleDataCallback;
+import com.test.core.ble.BleFactory;
 import com.test.feature.auth.data.AuthCallback;
 import com.test.feature.auth.data.AuthData;
-import retrofit2.Callback;
-import retrofit2.Response;
-import retrofit2.Call;
 
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -23,7 +20,6 @@ import com.test.feature.main.MainActivity;
 import com.test.core.server.ServerConnector;
 
 import com.test.R;
-import com.test.core.broadcast.BroadcastService;
 
 import java.io.IOException;
 
@@ -37,23 +33,8 @@ public class AuthActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_login);
         authData = new AuthData(this);
-        /*libreReceiver = new BroadcastReceiver();
-        IntentFilter filter = new IntentFilter();
-        filter.addAction("com.librelink.app.ThirdPartyIntegration.GLUCOSE_READING");
 
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-            registerReceiver(libreReceiver, filter, Context.RECEIVER_EXPORTED);
-        } else {
-            registerReceiver(libreReceiver, filter);
-        }
-*/
-        Intent serviceIntent = new Intent(this, BroadcastService.class);
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            startForegroundService(serviceIntent);
-        } else {
-            startService(serviceIntent);
-        }
-        //проверка авторизации
+
         if (AuthData.isAuthorized()) {
             navigateToMain();
             return;

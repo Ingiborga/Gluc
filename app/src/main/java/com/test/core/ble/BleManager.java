@@ -47,6 +47,13 @@ public class BleManager {
         void onDataReceived(byte[] data, BluetoothGattCharacteristic characteristic);
         void onBondingRequired();
         void onBondingComplete();
+        // ─── Новые callback-и для AiDEX controller ───
+        /** CCC-дескриптор записан успешно — notify/indicate включён на характеристике. */
+        void onNotifyEnabled(UUID characteristicUuid);
+        /** Ответ на readCharacteristic. */
+        void onCharacteristicRead(BluetoothGattCharacteristic characteristic, byte[] data);
+        /** Запись в характеристику подтверждена (onCharacteristicWrite SUCCESS). */
+        void onCharacteristicWriteConfirmed(UUID characteristicUuid);
     }
 
     public BleManager(Context context, BleManagerListener listener) {
@@ -66,7 +73,7 @@ public class BleManager {
 
             if (status == BluetoothGatt.GATT_SUCCESS) {
                 if (newState == BluetoothProfile.STATE_CONNECTED) {
-                    Log.d(TAG, "Connected to device: " + deviceAddress);
+                    Log.e(TAG, "Connected to device: " + deviceAddress);
                     isConnecting = false;
 
                     // Проверяем состояние bonding (статья #4)
@@ -78,7 +85,7 @@ public class BleManager {
                     }
 
                     if (bondState == BluetoothDevice.BOND_BONDING) {
-                        Log.d(TAG, "Bonding in progress, waiting...");
+                        Log.e(TAG, "Bonding in progress, waiting...");
                         if (listener != null) {
                             listener.onBondingRequired();
                         }
@@ -93,7 +100,7 @@ public class BleManager {
 
                     bleHandler.postDelayed(() -> {
                         if (bluetoothGatt != null) {
-                            Log.d(TAG, "Discovering services...");
+                            Log.e(TAG, "Discovering services...");
                             try {
                                 bluetoothGatt.discoverServices();
                             }catch(SecurityException e) {
@@ -103,7 +110,7 @@ public class BleManager {
                     }, delay);
 
                 } else if (newState == BluetoothProfile.STATE_DISCONNECTED) {
-                    Log.d(TAG, "Disconnected from device");
+                    Log.e(TAG, "Disconnected from device");
                     isDisconnecting = false;
                     isConnecting = false;
                     clearCommandQueue();
@@ -111,7 +118,7 @@ public class BleManager {
                     if (bluetoothGatt != null) {
                         try {
                             bluetoothGatt.close();
-                            Log.d(TAG, "Gatt closed successfully");
+                            Log.e(TAG, "Gatt closed successfully");
                         } catch (SecurityException e) {
                             Log.e(TAG, "Security exception while closing Gatt", e);
                         }
@@ -131,7 +138,7 @@ public class BleManager {
                 if (bluetoothGatt != null) {
                     try {
                         bluetoothGatt.close();
-                        Log.d(TAG, "Gatt closed successfully");
+                        Log.e(TAG, "Gatt closed successfully");
                     } catch (SecurityException e) {
                         Log.e(TAG, "Security exception while closing Gatt", e);
                     }
@@ -149,13 +156,13 @@ public class BleManager {
         @Override
         public void onServicesDiscovered(BluetoothGatt gatt, int status) {
             if (status == BluetoothGatt.GATT_SUCCESS) {
-                Log.d(TAG, "Services discovered. Total services: " + gatt.getServices().size());
+                Log.e(TAG, "Services discovered. Total services: " + gatt.getServices().size());
 
                 // Выводим все сервисы для отладки
                 for (BluetoothGattService service : gatt.getServices()) {
-                    Log.d(TAG, "Service: " + service.getUuid());
+                    Log.e(TAG, "Service: " + service.getUuid());
                     for (BluetoothGattCharacteristic characteristic : service.getCharacteristics()) {
-                        Log.d(TAG, "  Characteristic: " + characteristic.getUuid() +
+                        Log.e(TAG, "  Characteristic: " + characteristic.getUuid() +
                                 ", Properties: " + characteristic.getProperties());
                     }
                 }
@@ -178,7 +185,7 @@ public class BleManager {
                                          int status) {
             if (status == BluetoothGatt.GATT_SUCCESS) {
                 byte[] data = characteristic.getValue();
-                Log.d(TAG, "Characteristic read: " + characteristic.getUuid() +
+                Log.e(TAG, "Characteristic read: " + characteristic.getUuid() +
                         ", data length: " + (data != null ? data.length : 0));
 
                 if (listener != null && data != null) {
@@ -202,7 +209,7 @@ public class BleManager {
                                           BluetoothGattCharacteristic characteristic,
                                           int status) {
             if (status == BluetoothGatt.GATT_SUCCESS) {
-                Log.d(TAG, "Characteristic write successful: " + characteristic.getUuid());
+                Log.e(TAG, "Characteristic write successful: " + characteristic.getUuid());
             } else {
                 Log.e(TAG, "Characteristic write failed, status: " + status);
             }
@@ -219,7 +226,7 @@ public class BleManager {
                 byte[] dataCopy = new byte[originalData.length];
                 System.arraycopy(originalData, 0, dataCopy, 0, originalData.length);
 
-                Log.d(TAG, "Characteristic changed (notification): " + characteristic.getUuid() +
+                Log.e(TAG, "Characteristic changed (notification): " + characteristic.getUuid() +
                         ", data length: " + dataCopy.length);
 
                 if (listener != null) {
@@ -232,7 +239,12 @@ public class BleManager {
         public void onDescriptorWrite(BluetoothGatt gatt,
                                       BluetoothGattDescriptor descriptor,
                                       int status) {
-            Log.d(TAG, "Descriptor write, status: " + status);
+            Log.e(TAG, "Descriptor write, status: " + status
+                    + " uuid=" + descriptor.getCharacteristic().getUuid());
+            if (status == BluetoothGatt.GATT_SUCCESS && listener != null) {
+                // Notify/indicate включён — сообщаем контроллеру
+                listener.onNotifyEnabled(descriptor.getCharacteristic().getUuid());
+            }
             completeCommand();
         }
     };
@@ -245,7 +257,7 @@ public class BleManager {
             if (bluetoothGatt != null) {
                 try {
                     bluetoothGatt.close();
-                    Log.d(TAG, "Gatt closed successfully");
+                    Log.e(TAG, "Gatt closed successfully");
                 } catch (SecurityException e) {
                     Log.e(TAG, "Security exception while closing Gatt", e);
                 }
@@ -259,6 +271,7 @@ public class BleManager {
 
     // Подключение к устройству (статья #2)
     public void connect(BluetoothDevice device) {
+
         if (device == null) {
             Log.e(TAG, "Device is null");
             return;
@@ -277,7 +290,7 @@ public class BleManager {
             try {
                 bluetoothGatt = device.connectGatt(context, false, gattCallback,
                         BluetoothDevice.TRANSPORT_LE);
-                Log.d(TAG, "Gatt connect successfully");
+                Log.e(TAG, "Gatt connect successfully");
             } catch (SecurityException e) {
                 Log.e(TAG, "Security exception while connection Gatt", e);
             }
@@ -285,7 +298,7 @@ public class BleManager {
         } else {
             try {
                 bluetoothGatt = device.connectGatt(context, false, gattCallback);
-                Log.d(TAG, "Gatt connect successfully");
+                Log.e(TAG, "Gatt connect successfully");
             } catch (SecurityException e) {
                 Log.e(TAG, "Security exception while connection Gatt", e);
             }
@@ -307,7 +320,7 @@ public class BleManager {
         if (bluetoothGatt != null) {
             try {
                 bluetoothGatt.disconnect();
-                Log.d(TAG, "Gatt closed successfully");
+                Log.e(TAG, "Gatt closed successfully");
             } catch (SecurityException e) {
                 Log.e(TAG, "Security exception while closing Gatt", e);
             }
@@ -340,7 +353,7 @@ public class BleManager {
                 boolean result;
                 try {
                     result = bluetoothGatt.readCharacteristic(characteristic);
-                    Log.d(TAG, "Gatt read characteristic successfully");
+                    Log.e(TAG, "Gatt read characteristic successfully");
                 } catch (SecurityException e) {
                     Log.e(TAG, "Security exception while read characteristic Gatt", e);
                     result = false;
@@ -399,7 +412,7 @@ public class BleManager {
                 boolean result;
                 try {
                     result = bluetoothGatt.writeCharacteristic(characteristic);
-                    Log.d(TAG, "Gatt read characteristic successfully");
+                    Log.e(TAG, "Gatt read characteristic successfully");
                 } catch (SecurityException e) {
                     Log.e(TAG, "Security exception while read characteristic Gatt", e);
                     result = false;
@@ -460,7 +473,7 @@ public class BleManager {
                 boolean result;
                 try {
                     result = bluetoothGatt.setCharacteristicNotification(characteristic, enable);
-                    Log.d(TAG, "Gatt closed successfully");
+                    Log.e(TAG, "Gatt closed successfully");
                 } catch (SecurityException e) {
                     Log.e(TAG, "Security exception while closing Gatt", e);
                     result = false;
@@ -475,7 +488,7 @@ public class BleManager {
                 descriptor.setValue(finalValue);
                 try {
                     result = bluetoothGatt.writeDescriptor(descriptor);
-                    Log.d(TAG, "Gatt closed successfully");
+                    Log.e(TAG, "Gatt closed successfully");
                 } catch (SecurityException e) {
                     Log.e(TAG, "Security exception while closing Gatt", e);
                     result=false;
@@ -502,7 +515,7 @@ public class BleManager {
             Method refreshMethod = bluetoothGatt.getClass().getMethod("refresh");
             if (refreshMethod != null) {
                 boolean result = (boolean) refreshMethod.invoke(bluetoothGatt);
-                Log.d(TAG, "Services cache cleared: " + result);
+                Log.e(TAG, "Services cache cleared: " + result);
                 return result;
             }
         } catch (Exception e) {
@@ -556,7 +569,7 @@ public class BleManager {
         isCommandRunning = false;
         if (retryCount < MAX_RETRIES) {
             retryCount++;
-            Log.d(TAG, "Retrying command, attempt " + retryCount);
+            Log.e(TAG, "Retrying command, attempt " + retryCount);
             nextCommand();
         } else {
             Log.e(TAG, "Max retries reached, removing command");

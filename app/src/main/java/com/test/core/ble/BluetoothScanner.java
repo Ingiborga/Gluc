@@ -25,10 +25,14 @@ public class BluetoothScanner {
     private ScanCallback scanCallback;
     private boolean isScanning = false;
 
-    // UUID сервиса глюкозы (пример для Freestyle Libre)
+    // Aidex X / LinX / Lumi / Smart используют стандартный Bluetooth SIG
+    // Continuous Glucose Monitoring Service (0x181F) — совпадает с UUIDservice
     private static final UUID GLUCOSE_SERVICE_UUID =
-            UUID.fromString("00001808-0000-1000-8000-00805f9b34fb");
-
+            UUID.fromString("0000181f-0000-1000-8000-00805f9b34fb");
+    private static final String START_AIDEX_X = "AiDEX X-";
+    private static final String START_LINX = "LinX-";
+    private static final String START_LUMI = "Lumi-";
+    private static final String START_SMART = "Smart-";
     // Интерфейс для обратного вызова
     public interface ScanCallbackListener {
         void onDeviceFound(BluetoothDevice device, int rssi, byte[] scanRecord);
@@ -58,8 +62,25 @@ public class BluetoothScanner {
             return context.checkSelfPermission(Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED;
         }
     }
-
+    public static boolean isAidexDeviceName(String name) {
+        if (name == null) return false;
+        return name.startsWith(START_AIDEX_X)
+                || name.startsWith(START_LINX)
+                || name.startsWith(START_LUMI)
+                || name.startsWith(START_SMART);
+    }
     public void startScan(Context context) {
+        BluetoothAdapter adapter = BluetoothAdapter.getDefaultAdapter();
+        if (adapter == null || !adapter.isEnabled()) {
+            Log.e(TAG, "Bluetooth is OFF");
+            if (listener != null) listener.onScanFailed(2);
+            // опционально: попросить пользователя включить BT
+            // Intent enableBt = new Intent(BluetoothAdapter.ACTION_REQUEST_ENABLE);
+            // context.startActivity(enableBt);
+            return;
+        }
+        Log.e("BLE_DBG", "startScan called");
+        Log.e(TAG, "Start SCAN");
         // ПРОВЕРКА РАЗРЕШЕНИЙ ПЕРЕД СКАНИРОВАНИЕМ
         if (!hasScanPermissions(context)) {
             Log.e(TAG, "Missing required permissions for BLE scan");
@@ -79,10 +100,10 @@ public class BluetoothScanner {
 
         // Создаем фильтр для поиска только устройств с сервисом глюкозы
         List<ScanFilter> filters = new ArrayList<>();
-        ScanFilter filter = new ScanFilter.Builder()
-                .setServiceUuid(new ParcelUuid(GLUCOSE_SERVICE_UUID))
-                .build();
-        filters.add(filter);
+       // ScanFilter filter = new ScanFilter.Builder()
+        //        .setServiceUuid(new ParcelUuid(GLUCOSE_SERVICE_UUID))
+        //        .build();
+        //filters.add(filter);
 
         // Настройки сканирования
         ScanSettings settings = new ScanSettings.Builder()
@@ -99,13 +120,25 @@ public class BluetoothScanner {
                 super.onScanResult(callbackType, result);
                 BluetoothDevice device = result.getDevice();
                 int rssi = result.getRssi();
+                Log.e(TAG, "DEVICE FOUND: " + device.getAddress() + " RSSI: " + rssi);
+
                 byte[] scanRecord = result.getScanRecord() != null ?
                         result.getScanRecord().getBytes() : null;
+                String name = null;
+                try {
+                    name = device.getName();
+                } catch (SecurityException ignored) {}
+
+                // Доп. фильтр по имени: пропускаем не-AiDEX устройства
+                // (service UUID 0x181F могут рекламировать и другие CGM)
+                if (!isAidexDeviceName(name)) {
+                    return;
+                }
 
                 try {
-                    Log.d(TAG, "Device found: " + device.getName() + " [" + device.getAddress() + "] RSSI: " + rssi);
+                    Log.e(TAG, "AiDEX device found: " + name + " [" + device.getAddress() + "] RSSI: " + rssi);
                 } catch (SecurityException e) {
-                    Log.d(TAG, "Device found (name/address unavailable) RSSI: " + rssi);
+                    Log.e(TAG, "AiDEX device found (name/address unavailable) RSSI: " + rssi);
                 }
                 if (listener != null) {
                     listener.onDeviceFound(device, rssi, scanRecord);
@@ -130,9 +163,9 @@ public class BluetoothScanner {
 
         // ЗАПУСК СКАНИРОВАНИЯ С ОБРАБОТКОЙ SecurityException
         try {
-            bluetoothLeScanner.startScan(filters, settings, scanCallback);
+            bluetoothLeScanner.startScan(null, settings, scanCallback);
             isScanning = true;
-            Log.d(TAG, "Scan started successfully");
+            Log.e(TAG, "Scan started successfully");
         } catch (SecurityException e) {
             Log.e(TAG, "Security exception while starting scan", e);
             if (listener != null) {
@@ -146,7 +179,7 @@ public class BluetoothScanner {
             try {
                 bluetoothLeScanner.stopScan(scanCallback);
                 isScanning = false;
-                Log.d(TAG, "Scan stopped");
+                Log.e(TAG, "Scan stopped");
             } catch (SecurityException e) {
                 Log.e(TAG, "Security exception while stopping scan", e);
             }

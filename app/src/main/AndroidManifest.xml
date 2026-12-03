@@ -4,11 +4,16 @@
 
     <uses-permission android:name="android.permission.BLUETOOTH" />
     <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
-    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN"
+        android:usesPermissionFlags="neverForLocation" />
     <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="true" />
+
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
@@ -17,7 +22,7 @@
         android:usesCleartextTraffic="true"
         android:allowBackup="true"
         android:label="Test GLU"
-        android:theme="@style/Theme.AppCompat.Light.DarkActionBar">  <!-- ← ГЛАВНОЕ: ДОБАВЬТЕ ЭТУ СТРОКУ -->
+        android:theme="@style/Theme.AppCompat.Light.DarkActionBar">
         <activity
             android:name="com.test.feature.main.MainActivity"
             android:exported="false" />
@@ -35,19 +40,15 @@
         <activity
             android:name="com.test.feature.analyze.GraphActivity"
             android:exported="false" />
-
+        <service
+            android:name="com.test.core.ble.GlucoseMonitorService"
+            android:exported="true"
+            android:foregroundServiceType="connectedDevice" />
         <service
             android:name="com.test.core.broadcast.BroadcastService"
             android:foregroundServiceType="dataSync"
             android:enabled="true"
             android:exported="false" />
-        <receiver
-            android:name="com.test.core.ble.mock.GlucoseAlarmReceiver"
-            android:exported="false">
-            <intent-filter>
-                <action android:name="com.test.glucn.GLUCOSE_TICK" />
-            </intent-filter>
-        </receiver>
         <receiver
             android:name="com.test.core.broadcast.BroadcastReceiver"
             android:exported="true">

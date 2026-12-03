@@ -20,6 +20,7 @@ import androidx.core.content.ContextCompat;
 
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.test.R;
+import com.test.core.ble.BleFactory;
 import com.test.feature.auth.data.AuthData;
 import com.test.feature.main.data.GlucoseData;
 import com.test.feature.main.data.GlucoseSource;
@@ -38,6 +39,7 @@ public class MainActivity extends AppCompatActivity {
 
     //private BroadcastReceiver libreReceiver;
     private TextView glucoseValueText;
+    private String TAG = "MAIN";
     private TextView timestampText;
     private TextView statusText;
     private SharedPreferences prefs;
@@ -49,6 +51,7 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
         glucoseSource = new GlucoseSource(getApplicationContext());
+        Log.e(TAG, "Glucose started");
 
         glucoseValueText = findViewById(R.id.glucoseValueText);
         mainData = new MainData(this);
@@ -92,7 +95,38 @@ public class MainActivity extends AppCompatActivity {
             }
             return false;
         });
-        glucoseSource.start(new GlucoseData() {
+        checkPermissions();
+        BleFactory.init(getApplicationContext());
+
+        BleFactory.setCallback(new BleDataCallback() {
+            @Override public void onGlucoseDataReceived(float v, long ts) {
+                runOnUiThread(() -> updateGlucoseDisplay(v, ts));
+            }
+            @Override
+            public void onDeviceStatusChanged(String status) {
+                // "scanning", "connecting", "connected", "auth_ok", "disconnected"...
+                if (statusText != null) statusText.setText("Status: " + status);            }
+
+            @Override
+            public void onCurrentGlucose(float mmol, long ts) {
+
+            }
+
+            @Override
+            public void onError(String error) {
+                if (statusText != null) statusText.setText("Status: " + error);
+            }
+
+            @Override
+            public void onDeviceFound(String deviceName, String deviceAddress, int rssi) {
+                // опционально — показать найденные устройства в списке
+            }
+        });
+        BleFactory.connect("AiDEX X-XXXXXXXX");
+
+
+
+        /*glucoseSource.start(new GlucoseData() {
             @Override public void onGlucose(float mmol, long ts) {
                 main.post(() -> updateGlucoseDisplay(mmol, ts));
             }
@@ -101,8 +135,8 @@ public class MainActivity extends AppCompatActivity {
                     if (statusText != null) statusText.setText("Status: " + status);
                 });
             }
-        });
-        checkPermissions();
+        });*/
+
 
     }
     private void updateGlucoseDisplay(float glucoseMmolL, long timestamp) {//в окошечки приходят значения клюкозы
@@ -113,7 +147,7 @@ public class MainActivity extends AppCompatActivity {
             SimpleDateFormat sdf = new SimpleDateFormat("HH:mm:ss", Locale.getDefault());
             timestampText.setText("Last update: " + sdf.format(new Date(timestamp)));
         }
-        Log.d("MainActivity", String.format("Glucose updated: %.1f mmol/L (%.0f mg/dL)",
+        Log.e("MainActivity", String.format("Glucose updated: %.1f mmol/L (%.0f mg/dL)",
                 glucoseMmolL, glucoseMmolL * 18.0f));
     }
 
