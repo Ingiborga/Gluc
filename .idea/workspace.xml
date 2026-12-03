@@ -76,51 +76,7 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e9d47b17-46be-4444-bfa9-1735b34eb0d8" name="Changes" comment="refactor settings activity">
-      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/AidexController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/AidexCrypto.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.9/executionHistory/executionHistory.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/executionHistory/executionHistory.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.9/executionHistory/executionHistory.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/executionHistory/executionHistory.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.9/fileHashes/fileHashes.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/fileHashes/fileHashes.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.9/fileHashes/fileHashes.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/fileHashes/fileHashes.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.9/fileHashes/resourceHashesCache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.9/fileHashes/resourceHashesCache.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/file-system.probe" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/file-system.probe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/apk/accuchek_smartguide/debug/app-accuchek_smartguide-debug.apk" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/apk/accuchek_smartguide/debug/app-accuchek_smartguide-debug.apk" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/R.jar" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/R.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_1/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_1/graph.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_2/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_2/graph.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_3/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_3/graph.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_4/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_4/graph.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_5/graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/desugar_graph/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out/currentProject/dirs_bucket_5/graph.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/0/classes.dex" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/0/classes.dex" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/15/classes.dex" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/dex/accuchek_smartguideDebug/mergeProjectDexAccuchek_smartguideDebug/15/classes.dex" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/dex_archive_input_jar_hashes/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/dex_archive_input_jar_hashes/accuchek_smartguideDebug/dexBuilderAccuchek_smartguideDebug/out" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/packageAccuchek_smartguideDebug/tmp/accuchek_smartguideDebug/dex-renamer-state.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/incremental/packageAccuchek_smartguideDebug/tmp/accuchek_smartguideDebug/dex-renamer-state.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/incremental/packageAccuchek_smartguideDebug/tmp/accuchek_smartguideDebug/zip-cache/androidResources" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/incremental/packageAccuchek_smartguideDebug/tmp/accuchek_smartguideDebug/zip-cache/androidResources" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/linked_resources_binary_format/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/linked-resources-binary-format-accuchek_smartguideDebug.ap_" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/linked_resources_binary_format/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/linked-resources-binary-format-accuchek_smartguideDebug.ap_" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/manifest_merge_blame_file/accuchek_smartguideDebug/processAccuchek_smartguideDebugMainManifest/manifest-merger-blame-accuchek_smartguide-debug-report.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/manifest_merge_blame_file/accuchek_smartguideDebug/processAccuchek_smartguideDebugMainManifest/manifest-merger-blame-accuchek_smartguide-debug-report.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/merged_manifest/accuchek_smartguideDebug/processAccuchek_smartguideDebugMainManifest/AndroidManifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/merged_manifest/accuchek_smartguideDebug/processAccuchek_smartguideDebugMainManifest/AndroidManifest.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/merged_manifests/accuchek_smartguideDebug/processAccuchek_smartguideDebugManifest/AndroidManifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/merged_manifests/accuchek_smartguideDebug/processAccuchek_smartguideDebugManifest/AndroidManifest.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/packaged_manifests/accuchek_smartguideDebug/processAccuchek_smartguideDebugManifestForPackage/AndroidManifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/packaged_manifests/accuchek_smartguideDebug/processAccuchek_smartguideDebugManifestForPackage/AndroidManifest.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/runtime_symbol_list/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/R.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/runtime_symbol_list/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/R.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/intermediates/stable_resource_ids_file/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/stableIds.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/intermediates/stable_resource_ids_file/accuchek_smartguideDebug/processAccuchek_smartguideDebugResources/stableIds.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/outputs/apk/accuchek_smartguide/debug/app-accuchek_smartguide-debug.apk" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/outputs/apk/accuchek_smartguide/debug/app-accuchek_smartguide-debug.apk" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/outputs/logs/manifest-merger-accuchek_smartguide-debug-report.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/outputs/logs/manifest-merger-accuchek_smartguide-debug-report.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build/tmp/compileAccuchek_smartguideDebugJavaWithJavac/previous-compilation-data.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/build/tmp/compileAccuchek_smartguideDebugJavaWithJavac/previous-compilation-data.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/AndroidManifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/AndroidManifest.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/BleDataCallback.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/BleDataCallback.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/BleFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/BleFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/BleManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/BleManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/BluetoothScanner.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/BluetoothScanner.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/GlucoseMonitorService.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/core/ble/GlucoseMonitorService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/feature/auth/AuthActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/auth/AuthActivity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/feature/main/MainActivity.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/main/MainActivity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/test/feature/main/data/GlucoseSource.java" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/test/feature/main/data/GlucoseSource.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/local.properties" beforeDir="false" afterPath="$PROJECT_DIR$/local.properties" afterDir="false" />
-    </list>
+    <list default="true" id="e9d47b17-46be-4444-bfa9-1735b34eb0d8" name="Changes" comment="draft not tested" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -170,7 +126,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="Activity-cleaning" />
+        <entry key="$PROJECT_DIR$" value="feature-structure" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -218,7 +174,7 @@
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
     "com.google.services.firebase.aqiPopupShown": "true",
-    "git-widget-placeholder": "feature-structure",
+    "git-widget-placeholder": "aidex-connection",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "D:/proj/Gluc",
     "project.structure.last.edited": "Project",
@@ -551,7 +507,8 @@
     <MESSAGE value="refactor main + auth" />
     <MESSAGE value="refactor graph activity" />
     <MESSAGE value="refactor settings activity" />
-    <option name="LAST_COMMIT_MESSAGE" value="refactor settings activity" />
+    <MESSAGE value="draft not tested" />
+    <option name="LAST_COMMIT_MESSAGE" value="draft not tested" />
   </component>
   <component name="play_dynamic_filters_status">
     <option name="appIdToCheckInfo">
