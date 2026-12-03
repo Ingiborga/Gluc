@@ -12,6 +12,7 @@ import java.util.Collections;
 import java.util.Date;
 import java.util.HashMap;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 
 /**
@@ -39,9 +40,15 @@ import java.util.Map;
  * справочные показатели времени всасывания углеводов и достижения
  * постпрандиального пика гликемии.
  *
+ * Дополнительно модуль умеет рассчитывать ориентировочную дозу
+ * инсулина по формуле болюса:
+ *     Доза = ХЕ * углеводный_коэффициент +
+ *            (текущая_глюкоза - целевая_глюкоза) / чувствительность
+ *
  * ВАЖНО: класс реализует упрощённую образовательную модель прогноза
  * (для целей курсовой/учебной практики), а не клиническое средство
- * поддержки принятия решений. Он не рассчитывает дозы инсулина и не
+ * поддержки принятия решений. Он может рассчитывать ориентировочную
+ * дозу инсулина по индивидуальным настройкам пользователя, но не
  * заменяет консультацию врача.
  */
 public class GlucosePredictor {
@@ -54,12 +61,22 @@ public class GlucosePredictor {
 
     /** Время возврата уровня глюкозы к исходному значению, в минутах. */
     public static final int TIME_TO_BASELINE_MIN = 180;
-    private static SharedPreferences prefs;
 
+    /** Углеводный коэффициент по умолчанию, ЕД на 1 ХЕ. */
+    public static final float DEFAULT_CARB_COEFFICIENT = 1.0f;
+
+    /** Целевая глюкоза по умолчанию, ммоль/л. */
+    public static final float DEFAULT_TARGET_GLUCOSE = 6.0f;
+
+    /** Чувствительность к инсулину по умолчанию, ммоль/л на 1 ЕД. */
+    public static final float DEFAULT_SENSITIVITY = 2.0f;
+
+    private static SharedPreferences prefs;
 
     private GlucosePredictor() {
         // утилитарный класс, экземпляры не создаются
     }
+
     /**
      * Возвращает прогнозируемый пиковый уровень глюкозы после употребления
      * заданного количества ХЕ.
@@ -141,8 +158,8 @@ public class GlucosePredictor {
      */
     public static String getAdvice(float predictedGlucose, Context context) {
         SharedPreferences prefs = context.getSharedPreferences("MyPrefs", Context.MODE_PRIVATE);
-        float upperBound = Float.parseFloat(prefs.getString("upper_limit_glucose", "10"));
-        float lowerBound = Float.parseFloat(prefs.getString("lower_limit_glucose", "4"));
+        float upperBound = readFloat(prefs, "upper_limit_glucose", 10f);
+        float lowerBound = readFloat(prefs, "lower_limit_glucose", 4f);
         if (predictedGlucose > upperBound) {
             String advice = "Прогноз превышает верхнюю границу вашей нормы. ";
             Toast.makeText(context, advice, Toast.LENGTH_LONG).show();
@@ -158,6 +175,92 @@ public class GlucosePredictor {
         return advice;
     }
 
+    /**
+     * Рассчитывает ориентировочную дозу инсулина (ЕД) по формуле:
+     *   ХЕ * углеводный_коэффициент + (текущая_глюкоза - целевая_глюкоза) / чувствительность
+     *
+     * Значения коэффициентов берутся из настроек пользователя
+     * (SharedPreferences "MyPrefs"). Если ключ ещё не задан —
+     * используется значение по умолчанию.
+     *
+     * @param context        контекст для доступа к SharedPreferences
+     * @param breadUnits     количество ХЕ
+     * @param currentGlucose текущий уровень глюкозы, ммоль/л
+     * @return доза инсулина в ЕД (не может быть отрицательной)
+     */
+    public static float calculateInsulinDose(Context context, float breadUnits, float currentGlucose) {
+        SharedPreferences prefs = context.getSharedPreferences("MyPrefs", Context.MODE_PRIVATE);
+        float carbCoefficient = readFloat(prefs, "carb_coefficient", DEFAULT_CARB_COEFFICIENT);
+        float targetGlucose = readFloat(prefs, "target_glucose", DEFAULT_TARGET_GLUCOSE);
+        float sensitivity = readFloat(prefs, "sensitivity", DEFAULT_SENSITIVITY);
+
+        return calculateInsulinDose(breadUnits, currentGlucose,
+                carbCoefficient, targetGlucose, sensitivity);
+    }
+
+    /**
+     * Перегрузка без Context — все параметры передаются явно.
+     * Полезна для unit-тестов.
+     *
+     * @param breadUnits      количество ХЕ
+     * @param currentGlucose  текущий уровень глюкозы, ммоль/л
+     * @param carbCoefficient углеводный коэффициент, ЕД на 1 ХЕ
+     * @param targetGlucose   целевая глюкоза, ммоль/л
+     * @param sensitivity     чувствительность к инсулину, ммоль/л на 1 ЕД
+     * @return доза инсулина в ЕД (не может быть отрицательной)
+     */
+    public static float calculateInsulinDose(float breadUnits,
+                                             float currentGlucose,
+                                             float carbCoefficient,
+                                             float targetGlucose,
+                                             float sensitivity) {
+        validateInputs(currentGlucose, breadUnits);
+        if (carbCoefficient < 0) {
+            throw new IllegalArgumentException("Углеводный коэффициент не может быть отрицательным");
+        }
+        if (targetGlucose < 0) {
+            throw new IllegalArgumentException("Целевая глюкоза не может быть отрицательной");
+        }
+        if (sensitivity <= 0) {
+            throw new IllegalArgumentException("Чувствительность должна быть больше нуля");
+        }
+
+        float foodBolus = breadUnits * carbCoefficient;
+        float correctionBolus = (currentGlucose - targetGlucose) / sensitivity;
+        float total = foodBolus + correctionBolus;
+
+        // Отрицательную дозу колоть нельзя — обрезаем по нулю
+        return Math.max(total, 0f);
+    }
+
+    /**
+     * Текстовая рекомендация с ориентировочной дозой инсулина.
+     * Учитывает только формулу болюса, без учёта активного инсулина (IOB)
+     * и физической активности.
+     */
+    public static String getInsulinAdvice(Context context, float breadUnits, float currentGlucose) {
+        float dose = calculateInsulinDose(context, breadUnits, currentGlucose);
+        String advice = String.format(
+                Locale.getDefault(),
+                "Ориентировочная доза инсулина: %.1f ЕД (округлите по вашей ручке/помпе).",
+                dose);
+        Toast.makeText(context, advice, Toast.LENGTH_LONG).show();
+        return advice;
+    }
+
+    /**
+     * Безопасное чтение float-настройки из SharedPreferences.
+     * При отсутствии ключа или некорректном значении возвращает значение по умолчанию.
+     */
+    private static float readFloat(SharedPreferences p, String key, float defaultValue) {
+        try {
+            String raw = p.getString(key, String.valueOf(defaultValue));
+            return Float.parseFloat(raw);
+        } catch (NumberFormatException e) {
+            return defaultValue;
+        }
+    }
+
     private static void validateInputs(float currentGlucose, float breadUnits) {
         if (currentGlucose < 0) {
             throw new IllegalArgumentException("Текущий уровень глюкозы не может быть отрицательным");
@@ -170,9 +273,9 @@ public class GlucosePredictor {
     /**
      * Пример использования модуля.
      */
-    public static Map<String, List<?>> main(float current, String current_time, float xe, int step ) throws ParseException {
+    public static Map<String, List<?>> main(float current, String current_time, float xe, int step) throws ParseException {
         ArrayList<Float> glucose_values = new ArrayList<>();
-        ArrayList<String> date_values= new ArrayList<>();
+        ArrayList<String> date_values = new ArrayList<>();
 
         float peak = predictPeakGlucose(current, xe);
         float[] curve = predictCurve(current, xe, step, TIME_TO_BASELINE_MIN);
@@ -193,4 +296,3 @@ public class GlucosePredictor {
         return result;
     }
 }
-

@@ -4,7 +4,7 @@
             "outputFile": "com.test.app-mergeAccuchek_smartguideDebugResources-44:/values-v25/values-v25.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\user\\.gradle\\caches\\8.9\\transforms\\8a73aa749701b171ce1b1a296afd5362\\transformed\\appcompat-1.6.1\\res\\values-v25\\values-v25.xml",
+                    "source": "C:\\Users\\Genji\\.gradle\\caches\\8.9\\transforms\\8a73aa749701b171ce1b1a296afd5362\\transformed\\appcompat-1.6.1\\res\\values-v25\\values-v25.xml",
                     "from": {
                         "startLines": "2,3,4,6",
                         "startColumns": "4,4,4,4",
